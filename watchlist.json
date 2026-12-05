@@ -1,0 +1,35 @@
+{
+  "type": "snooker",
+  "description": "Mots-clés de détection du snooker dans la grille EPG (titre, sous-titre, catégorie — pas la description). Édite cette liste pour affiner. Eurosport NL : les intitulés peuvent être en néerlandais (WK = Championnat du monde).",
+  "motscles": [
+    "snooker"
+  ],
+  "competitions": {
+    "uk championship": "UK Championship",
+    "world grand prix": "World Grand Prix",
+    "players championship": "Players Championship",
+    "tour championship": "Tour Championship",
+    "champion of champions": "Champion of Champions",
+    "shoot out": "Shoot Out",
+    "shoot-out": "Shoot Out",
+    "scottish open": "Scottish Open",
+    "english open": "English Open",
+    "northern ireland open": "Northern Ireland Open",
+    "welsh open": "Welsh Open",
+    "world open": "World Open",
+    "international championship": "International Championship",
+    "british open": "British Open",
+    "wuhan open": "Wuhan Open",
+    "china open": "China Open",
+    "saudi arabia": "Saudi Arabia Masters",
+    "riyadh": "Riyadh Season Championship",
+    "xi'an": "Xi'an Grand Prix",
+    "shanghai": "Shanghai Masters",
+    "masters": "Masters",
+    "championnat du monde": "Championnat du monde",
+    "world championship": "Championnat du monde",
+    "championnats du monde": "Championnat du monde",
+    "wereldkampioenschap": "Championnat du monde",
+    "wk": "Championnat du monde"
+  }
+}

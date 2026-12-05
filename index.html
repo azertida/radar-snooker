@@ -678,14 +678,6 @@ function formatDayHeading(iso) {
   return `${days[d.getDay()]} ${d.getDate() === 1 ? "1er" : d.getDate()} ${months[d.getMonth()]}`;
 }
 
-function relativeDay(iso) {
-  const now = Date.now();
-  const key = dayKey(iso);
-  if (key === dayKey(now)) return "aujourd'hui";
-  if (key === dayKey(now + 24 * 3600 * 1000)) return 'demain';
-  return '';
-}
-
 function renderByDate(programmes) {
   // Regroupe les diffusions par jour, dans l'ordre chronologique
   const sorted = [...programmes].sort((a, b) => new Date(a.start) - new Date(b.start));
@@ -700,13 +692,12 @@ function renderByDate(programmes) {
   const undated = sorted.filter(p => !p.start);
 
   return groups.map(g => {
-    const rel = relativeDay(g.start);
     const count = `${g.items.length} ${g.items.length > 1 ? 'diffusions' : 'diffusion'}`;
     return `
       <section class="day-group">
         <header class="day-heading">
           <span class="day-name">${formatDayHeading(g.start)}</span>
-          <span class="day-count">${rel ? rel + ' · ' : ''}${count}</span>
+          <span class="day-count">${count}</span>
         </header>
         ${g.items.map(p => renderCard(p, true)).join('')}
       </section>

@@ -1,10 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <channels>
-  <!-- Eurosport, versions néerlandophones : identifiant Pickx retrouvé par le nom.
-       Si le journal de l'Action affiche « introuvable chez Pickx »,
-       ajouter ntv_id="…" sur la balise pour forcer la correspondance. -->
-  <channel site="pickx.be" lang="nl" xmltv_id="Eurosport1NL.be@HD">Eurosport 1 NL</channel>
-  <channel site="pickx.be" lang="nl" xmltv_id="Eurosport2NL.be@HD">Eurosport 2 NL</channel>
+  <!-- Eurosport, versions néerlandophones : chez Pickx « Eurosport 1 N » (1220)
+       et « Eurosport 2 N » (1221). Versions FR : 1087 et 1088. -->
+  <channel site="pickx.be" lang="nl" xmltv_id="Eurosport1NL.be@HD" ntv_id="1220">Eurosport 1 NL</channel>
+  <channel site="pickx.be" lang="nl" xmltv_id="Eurosport2NL.be@HD" ntv_id="1221">Eurosport 2 NL</channel>
 
   <!-- Chaînes britanniques (identifiants repris de radar-rugby) -->
   <channel site="pickx.be" lang="en" xmltv_id="BBCOne.uk@HD" ntv_id="1164" site_id="UID2355">BBC One</channel>

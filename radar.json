@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T20:02:58.954612+00:00",
+  "generated_at": "2026-12-05T20:09:21.497294+00:00",
   "window_start": "2026-12-05",
   "window_end": "2026-12-12",
   "source": "Pickx via iptv-org/epg",
@@ -18,7 +18,8 @@
       "competition": "UK Championship",
       "matched_keyword": "snooker",
       "description": "Wie volgt Neil Robertson op als winnaar van het UK Championship in het Barbican Centre?",
-      "category": "Snooker"
+      "category": "Snooker",
+      "rediffusion": true
     },
     {
       "start": "2026-12-05T03:00:00+00:00",
@@ -29,7 +30,8 @@
       "competition": "UK Championship",
       "matched_keyword": "snooker",
       "description": "Wie volgt Neil Robertson op als winnaar van het UK Championship in het Barbican Centre?",
-      "category": "Snooker"
+      "category": "Snooker",
+      "rediffusion": true
     },
     {
       "start": "2026-12-05T05:30:00+00:00",
@@ -40,7 +42,8 @@
       "competition": "UK Championship",
       "matched_keyword": "snooker",
       "description": "Wie volgt Neil Robertson op als winnaar van het UK Championship in het Barbican Centre?",
-      "category": "Snooker"
+      "category": "Snooker",
+      "rediffusion": true
     },
     {
       "start": "2026-12-05T07:30:00+00:00",
@@ -51,7 +54,8 @@
       "competition": "UK Championship",
       "matched_keyword": "snooker",
       "description": "Wie volgt Neil Robertson op als winnaar van het UK Championship in het Barbican Centre?",
-      "category": "Snooker"
+      "category": "Snooker",
+      "rediffusion": true
     },
     {
       "start": "2026-12-05T13:00:00+00:00",
@@ -62,7 +66,8 @@
       "competition": "UK Championship",
       "matched_keyword": "snooker",
       "description": "Live coverage from day 8 of the 2026 UK Snooker Championship.",
-      "category": "Snooker"
+      "category": "Snooker",
+      "rediffusion": false
     },
     {
       "start": "2026-12-05T14:15:00+00:00",
@@ -73,7 +78,8 @@
       "competition": "UK Championship",
       "matched_keyword": "snooker",
       "description": "Liveverslag van het UK Championship, het eerste Triple Crown-toernooi van het snookerseizoen.",
-      "category": "Snooker"
+      "category": "Snooker",
+      "rediffusion": false
     },
     {
       "start": "2026-12-05T19:00:00+00:00",
@@ -84,7 +90,8 @@
       "competition": "UK Championship",
       "matched_keyword": "snooker",
       "description": "Liveverslag van het UK Championship, het eerste Triple Crown-toernooi van het snookerseizoen.",
-      "category": "Snooker"
+      "category": "Snooker",
+      "rediffusion": false
     },
     {
       "start": "2026-12-05T19:30:00+00:00",
@@ -95,7 +102,8 @@
       "competition": "UK Championship",
       "matched_keyword": "snooker",
       "description": "Live coverage from day 8 of the 2026 UK Snooker Championship.",
-      "category": "Snooker"
+      "category": "Snooker",
+      "rediffusion": false
     },
     {
       "start": "2026-12-06T00:30:00+00:00",
@@ -106,7 +114,8 @@
       "competition": "UK Championship",
       "matched_keyword": "snooker",
       "description": "Wie volgt Neil Robertson op als winnaar van het UK Championship in het Barbican Centre?",
-      "category": "Snooker"
+      "category": "Snooker",
+      "rediffusion": true
     },
     {
       "start": "2026-12-06T03:00:00+00:00",
@@ -117,7 +126,8 @@
       "competition": "UK Championship",
       "matched_keyword": "snooker",
       "description": "Wie volgt Neil Robertson op als winnaar van het UK Championship in het Barbican Centre?",
-      "category": "Snooker"
+      "category": "Snooker",
+      "rediffusion": true
     },
     {
       "start": "2026-12-06T05:30:00+00:00",
@@ -128,7 +138,8 @@
       "competition": "UK Championship",
       "matched_keyword": "snooker",
       "description": "Wie volgt Neil Robertson op als winnaar van het UK Championship in het Barbican Centre?",
-      "category": "Snooker"
+      "category": "Snooker",
+      "rediffusion": true
     },
     {
       "start": "2026-12-06T13:00:00+00:00",
@@ -139,7 +150,8 @@
       "competition": "UK Championship",
       "matched_keyword": "snooker",
       "description": "Live coverage from the final day of the 2026 UK Snooker Championship.",
-      "category": "Snooker"
+      "category": "Snooker",
+      "rediffusion": false
     },
     {
       "start": "2026-12-06T13:00:00+00:00",
@@ -150,7 +162,8 @@
       "competition": "UK Championship",
       "matched_keyword": "snooker",
       "description": "Liveverslag van het UK Championship, het eerste Triple Crown-toernooi van het snookerseizoen.",
-      "category": "Snooker"
+      "category": "Snooker",
+      "rediffusion": false
     },
     {
       "start": "2026-12-06T14:30:00+00:00",
@@ -161,7 +174,8 @@
       "competition": "UK Championship",
       "matched_keyword": "snooker",
       "description": "Live coverage from day 9 of the 2026 UK Snooker Championship.",
-      "category": "Snooker"
+      "category": "Snooker",
+      "rediffusion": false
     },
     {
       "start": "2026-12-06T19:00:00+00:00",
@@ -172,7 +186,8 @@
       "competition": "UK Championship",
       "matched_keyword": "snooker",
       "description": "Liveverslag van het UK Championship, het eerste Triple Crown-toernooi van het snookerseizoen.",
-      "category": "Snooker"
+      "category": "Snooker",
+      "rediffusion": false
     },
     {
       "start": "2026-12-06T19:00:00+00:00",
@@ -183,7 +198,8 @@
       "competition": "UK Championship",
       "matched_keyword": "snooker",
       "description": "Live coverage from day 9 of the 2026 UK Snooker Championship.",
-      "category": "Snooker"
+      "category": "Snooker",
+      "rediffusion": false
     },
     {
       "start": "2026-12-06T19:00:00+00:00",
@@ -194,7 +210,8 @@
       "competition": "UK Championship",
       "matched_keyword": "snooker",
       "description": "Het UK Championship is een professioneel snookertoernooi dat jaarlijks wordt gehouden in het Barbican Centre in York, Engeland. Het is een van de Triple Crown-evenementen van de sport, naast het Wereldkampioenschap en de Masters.",
-      "category": "Snooker"
+      "category": "Snooker",
+      "rediffusion": false
     },
     {
       "start": "2026-12-06T21:00:00+00:00",
@@ -205,7 +222,8 @@
       "competition": "UK Championship",
       "matched_keyword": "snooker",
       "description": "Liveverslag van het UK Championship, het eerste Triple Crown-toernooi van het snookerseizoen.",
-      "category": "Snooker"
+      "category": "Snooker",
+      "rediffusion": false
     },
     {
       "start": "2026-12-07T00:30:00+00:00",
@@ -216,7 +234,8 @@
       "competition": "UK Championship",
       "matched_keyword": "snooker",
       "description": "Verslag van de finale van het UK Championship.",
-      "category": "Snooker"
+      "category": "Snooker",
+      "rediffusion": true
     },
     {
       "start": "2026-12-07T02:30:00+00:00",
@@ -227,7 +246,8 @@
       "competition": "UK Championship",
       "matched_keyword": "snooker",
       "description": "Verslag van de finale van het UK Championship.",
-      "category": "Snooker"
+      "category": "Snooker",
+      "rediffusion": true
     },
     {
       "start": "2026-12-07T04:00:00+00:00",
@@ -238,7 +258,8 @@
       "competition": "UK Championship",
       "matched_keyword": "snooker",
       "description": "Verslag van de finale van het UK Championship.",
-      "category": "Snooker"
+      "category": "Snooker",
+      "rediffusion": true
     },
     {
       "start": "2026-12-07T06:00:00+00:00",
@@ -249,7 +270,8 @@
       "competition": "UK Championship",
       "matched_keyword": "snooker",
       "description": "Verslag van de finale van het UK Championship.",
-      "category": "Snooker"
+      "category": "Snooker",
+      "rediffusion": true
     },
     {
       "start": "2026-12-07T09:00:00+00:00",
@@ -260,7 +282,8 @@
       "competition": "UK Championship",
       "matched_keyword": "snooker",
       "description": "Verslag van de finale van het UK Championship.",
-      "category": "Snooker"
+      "category": "Snooker",
+      "rediffusion": true
     },
     {
       "start": "2026-12-07T11:00:00+00:00",
@@ -271,7 +294,8 @@
       "competition": "UK Championship",
       "matched_keyword": "snooker",
       "description": "Verslag van de finale van het UK Championship.",
-      "category": "Snooker"
+      "category": "Snooker",
+      "rediffusion": true
     },
     {
       "start": "2026-12-07T13:00:00+00:00",
@@ -282,7 +306,8 @@
       "competition": "UK Championship",
       "matched_keyword": "snooker",
       "description": "Verslag van de finale van het UK Championship.",
-      "category": "Snooker"
+      "category": "Snooker",
+      "rediffusion": true
     },
     {
       "start": "2026-12-07T15:00:00+00:00",
@@ -293,7 +318,8 @@
       "competition": "UK Championship",
       "matched_keyword": "snooker",
       "description": "Verslag van de finale van het UK Championship.",
-      "category": "Snooker"
+      "category": "Snooker",
+      "rediffusion": true
     },
     {
       "start": "2026-12-07T17:00:00+00:00",
@@ -304,7 +330,8 @@
       "competition": "UK Championship",
       "matched_keyword": "snooker",
       "description": "Verslag van de finale van het UK Championship.",
-      "category": "Snooker"
+      "category": "Snooker",
+      "rediffusion": true
     },
     {
       "start": "2026-12-07T19:00:00+00:00",
@@ -315,7 +342,8 @@
       "competition": "UK Championship",
       "matched_keyword": "snooker",
       "description": "Verslag van de finale van het UK Championship.",
-      "category": "Snooker"
+      "category": "Snooker",
+      "rediffusion": true
     },
     {
       "start": "2026-12-07T21:00:00+00:00",
@@ -326,7 +354,8 @@
       "competition": "UK Championship",
       "matched_keyword": "snooker",
       "description": "Verslag van de finale van het UK Championship.",
-      "category": "Snooker"
+      "category": "Snooker",
+      "rediffusion": true
     },
     {
       "start": "2026-12-07T23:00:00+00:00",
@@ -337,7 +366,8 @@
       "competition": "International Championship",
       "matched_keyword": "snooker",
       "description": "Liveverslag van het International Championship, een toernooi op de World Snooker Tour in het Chinese Nanjing.",
-      "category": "Snooker"
+      "category": "Snooker",
+      "rediffusion": true
     },
     {
       "start": "2026-12-08T00:30:00+00:00",
@@ -348,7 +378,8 @@
       "competition": "International Championship",
       "matched_keyword": "snooker",
       "description": "Liveverslag van het International Championship, een toernooi op de World Snooker Tour in het Chinese Nanjing.",
-      "category": "Snooker"
+      "category": "Snooker",
+      "rediffusion": true
     },
     {
       "start": "2026-12-08T02:30:00+00:00",
@@ -359,7 +390,8 @@
       "competition": "International Championship",
       "matched_keyword": "snooker",
       "description": "Liveverslag van het International Championship, een toernooi op de World Snooker Tour in het Chinese Nanjing.",
-      "category": "Snooker"
+      "category": "Snooker",
+      "rediffusion": true
     },
     {
       "start": "2026-12-08T04:00:00+00:00",
@@ -370,7 +402,8 @@
       "competition": "International Championship",
       "matched_keyword": "snooker",
       "description": "Liveverslag van het International Championship, een toernooi op de World Snooker Tour in het Chinese Nanjing.",
-      "category": "Snooker"
+      "category": "Snooker",
+      "rediffusion": true
     },
     {
       "start": "2026-12-08T06:00:00+00:00",
@@ -381,7 +414,8 @@
       "competition": "International Championship",
       "matched_keyword": "snooker",
       "description": "Liveverslag van het International Championship, een toernooi op de World Snooker Tour in het Chinese Nanjing.",
-      "category": "Snooker"
+      "category": "Snooker",
+      "rediffusion": true
     },
     {
       "start": "2026-12-08T07:30:00+00:00",
@@ -392,7 +426,8 @@
       "competition": "International Championship",
       "matched_keyword": "snooker",
       "description": "Liveverslag van het International Championship, een toernooi op de World Snooker Tour in het Chinese Nanjing.",
-      "category": "Snooker"
+      "category": "Snooker",
+      "rediffusion": true
     },
     {
       "start": "2026-12-08T09:00:00+00:00",
@@ -403,7 +438,8 @@
       "competition": "International Championship",
       "matched_keyword": "snooker",
       "description": "Liveverslag van het International Championship, een toernooi op de World Snooker Tour in het Chinese Nanjing.",
-      "category": "Snooker"
+      "category": "Snooker",
+      "rediffusion": true
     },
     {
       "start": "2026-12-08T11:00:00+00:00",
@@ -414,7 +450,8 @@
       "competition": "International Championship",
       "matched_keyword": "snooker",
       "description": "Liveverslag van het International Championship, een toernooi op de World Snooker Tour in het Chinese Nanjing.",
-      "category": "Snooker"
+      "category": "Snooker",
+      "rediffusion": true
     },
     {
       "start": "2026-12-08T13:00:00+00:00",
@@ -425,7 +462,8 @@
       "competition": "International Championship",
       "matched_keyword": "snooker",
       "description": "Liveverslag van het International Championship, een toernooi op de World Snooker Tour in het Chinese Nanjing.",
-      "category": "Snooker"
+      "category": "Snooker",
+      "rediffusion": true
     },
     {
       "start": "2026-12-08T15:00:00+00:00",
@@ -436,7 +474,8 @@
       "competition": "International Championship",
       "matched_keyword": "snooker",
       "description": "Liveverslag van het International Championship, een toernooi op de World Snooker Tour in het Chinese Nanjing.",
-      "category": "Snooker"
+      "category": "Snooker",
+      "rediffusion": true
     },
     {
       "start": "2026-12-08T17:00:00+00:00",
@@ -447,7 +486,8 @@
       "competition": "International Championship",
       "matched_keyword": "snooker",
       "description": "Liveverslag van het International Championship, een toernooi op de World Snooker Tour in het Chinese Nanjing.",
-      "category": "Snooker"
+      "category": "Snooker",
+      "rediffusion": true
     },
     {
       "start": "2026-12-08T20:30:00+00:00",
@@ -458,7 +498,8 @@
       "competition": "International Championship",
       "matched_keyword": "snooker",
       "description": "Liveverslag van het International Championship, een toernooi op de World Snooker Tour in het Chinese Nanjing.",
-      "category": "Snooker"
+      "category": "Snooker",
+      "rediffusion": true
     },
     {
       "start": "2026-12-08T22:00:00+00:00",
@@ -469,7 +510,8 @@
       "competition": "International Championship",
       "matched_keyword": "snooker",
       "description": "Liveverslag van het International Championship, een toernooi op de World Snooker Tour in het Chinese Nanjing.",
-      "category": "Snooker"
+      "category": "Snooker",
+      "rediffusion": true
     },
     {
       "start": "2026-12-08T23:00:00+00:00",
@@ -480,7 +522,8 @@
       "competition": "UK Championship",
       "matched_keyword": "snooker",
       "description": "Verslag van de finale van het UK Championship.",
-      "category": "Snooker"
+      "category": "Snooker",
+      "rediffusion": true
     },
     {
       "start": "2026-12-09T00:30:00+00:00",
@@ -491,7 +534,8 @@
       "competition": "UK Championship",
       "matched_keyword": "snooker",
       "description": "Verslag van de finale van het UK Championship.",
-      "category": "Snooker"
+      "category": "Snooker",
+      "rediffusion": true
     },
     {
       "start": "2026-12-09T02:30:00+00:00",
@@ -502,7 +546,8 @@
       "competition": "UK Championship",
       "matched_keyword": "snooker",
       "description": "Verslag van de finale van het UK Championship.",
-      "category": "Snooker"
+      "category": "Snooker",
+      "rediffusion": true
     },
     {
       "start": "2026-12-09T04:00:00+00:00",
@@ -513,7 +558,8 @@
       "competition": "UK Championship",
       "matched_keyword": "snooker",
       "description": "Verslag van de finale van het UK Championship.",
-      "category": "Snooker"
+      "category": "Snooker",
+      "rediffusion": true
     },
     {
       "start": "2026-12-09T06:00:00+00:00",
@@ -524,7 +570,8 @@
       "competition": "UK Championship",
       "matched_keyword": "snooker",
       "description": "Verslag van de finale van het UK Championship.",
-      "category": "Snooker"
+      "category": "Snooker",
+      "rediffusion": true
     },
     {
       "start": "2026-12-09T07:30:00+00:00",
@@ -535,7 +582,8 @@
       "competition": "UK Championship",
       "matched_keyword": "snooker",
       "description": "Verslag van de finale van het UK Championship.",
-      "category": "Snooker"
+      "category": "Snooker",
+      "rediffusion": true
     },
     {
       "start": "2026-12-09T09:00:00+00:00",
@@ -546,7 +594,8 @@
       "competition": "UK Championship",
       "matched_keyword": "snooker",
       "description": "Verslag van de finale van het UK Championship.",
-      "category": "Snooker"
+      "category": "Snooker",
+      "rediffusion": true
     },
     {
       "start": "2026-12-09T11:00:00+00:00",
@@ -557,7 +606,8 @@
       "competition": "UK Championship",
       "matched_keyword": "snooker",
       "description": "Verslag van de finale van het UK Championship.",
-      "category": "Snooker"
+      "category": "Snooker",
+      "rediffusion": true
     },
     {
       "start": "2026-12-09T13:00:00+00:00",
@@ -568,7 +618,8 @@
       "competition": "Shoot Out",
       "matched_keyword": "snooker",
       "description": "Verslag van de snooker Shoot Out.",
-      "category": "Snooker"
+      "category": "Snooker",
+      "rediffusion": false
     },
     {
       "start": "2026-12-09T19:50:00+00:00",
@@ -579,7 +630,8 @@
       "competition": "Shoot Out",
       "matched_keyword": "snooker",
       "description": "Verslag van de snooker Shoot Out.",
-      "category": "Snooker"
+      "category": "Snooker",
+      "rediffusion": false
     },
     {
       "start": "2026-12-10T00:30:00+00:00",
@@ -590,7 +642,8 @@
       "competition": "Shoot Out",
       "matched_keyword": "snooker",
       "description": "Verslag van het Shoot Out toernooi vanuit de Morningside Arena in Leicester.",
-      "category": "Snooker"
+      "category": "Snooker",
+      "rediffusion": true
     },
     {
       "start": "2026-12-10T02:30:00+00:00",
@@ -601,7 +654,8 @@
       "competition": "Shoot Out",
       "matched_keyword": "snooker",
       "description": "Verslag van het Shoot Out toernooi vanuit de Morningside Arena in Leicester.",
-      "category": "Snooker"
+      "category": "Snooker",
+      "rediffusion": true
     },
     {
       "start": "2026-12-10T04:00:00+00:00",
@@ -612,7 +666,8 @@
       "competition": "Shoot Out",
       "matched_keyword": "snooker",
       "description": "Verslag van het Shoot Out toernooi vanuit de Morningside Arena in Leicester.",
-      "category": "Snooker"
+      "category": "Snooker",
+      "rediffusion": true
     },
     {
       "start": "2026-12-10T06:00:00+00:00",
@@ -623,7 +678,8 @@
       "competition": "Shoot Out",
       "matched_keyword": "snooker",
       "description": "Verslag van het Shoot Out toernooi vanuit de Morningside Arena in Leicester.",
-      "category": "Snooker"
+      "category": "Snooker",
+      "rediffusion": true
     },
     {
       "start": "2026-12-10T07:30:00+00:00",
@@ -634,7 +690,8 @@
       "competition": "Shoot Out",
       "matched_keyword": "snooker",
       "description": "Verslag van het Shoot Out toernooi vanuit de Morningside Arena in Leicester.",
-      "category": "Snooker"
+      "category": "Snooker",
+      "rediffusion": true
     },
     {
       "start": "2026-12-10T09:00:00+00:00",
@@ -645,7 +702,8 @@
       "competition": "Shoot Out",
       "matched_keyword": "snooker",
       "description": "Verslag van het Shoot Out toernooi vanuit de Morningside Arena in Leicester.",
-      "category": "Snooker"
+      "category": "Snooker",
+      "rediffusion": true
     },
     {
       "start": "2026-12-10T13:00:00+00:00",
@@ -656,7 +714,8 @@
       "competition": "Shoot Out",
       "matched_keyword": "snooker",
       "description": "Verslag van de snooker Shoot Out.",
-      "category": "Snooker"
+      "category": "Snooker",
+      "rediffusion": true
     },
     {
       "start": "2026-12-10T14:35:00+00:00",
@@ -667,7 +726,8 @@
       "competition": "Shoot Out",
       "matched_keyword": "snooker",
       "description": "Verslag van de snooker Shoot Out.",
-      "category": "Snooker"
+      "category": "Snooker",
+      "rediffusion": true
     },
     {
       "start": "2026-12-10T19:00:00+00:00",
@@ -678,7 +738,8 @@
       "competition": "Shoot Out",
       "matched_keyword": "snooker",
       "description": "Verslag van de snooker Shoot Out.",
-      "category": "Snooker"
+      "category": "Snooker",
+      "rediffusion": true
     },
     {
       "start": "2026-12-11T00:30:00+00:00",
@@ -689,7 +750,8 @@
       "competition": "Shoot Out",
       "matched_keyword": "snooker",
       "description": "Verslag van het Shoot Out toernooi vanuit de Morningside Arena in Leicester.",
-      "category": "Snooker"
+      "category": "Snooker",
+      "rediffusion": true
     },
     {
       "start": "2026-12-11T02:30:00+00:00",
@@ -700,7 +762,8 @@
       "competition": "Shoot Out",
       "matched_keyword": "snooker",
       "description": "Verslag van het Shoot Out toernooi vanuit de Morningside Arena in Leicester.",
-      "category": "Snooker"
+      "category": "Snooker",
+      "rediffusion": true
     },
     {
       "start": "2026-12-11T04:00:00+00:00",
@@ -711,7 +774,8 @@
       "competition": "Shoot Out",
       "matched_keyword": "snooker",
       "description": "Verslag van het Shoot Out toernooi vanuit de Morningside Arena in Leicester.",
-      "category": "Snooker"
+      "category": "Snooker",
+      "rediffusion": true
     },
     {
       "start": "2026-12-11T06:00:00+00:00",
@@ -722,7 +786,8 @@
       "competition": "Shoot Out",
       "matched_keyword": "snooker",
       "description": "Verslag van het Shoot Out toernooi vanuit de Morningside Arena in Leicester.",
-      "category": "Snooker"
+      "category": "Snooker",
+      "rediffusion": true
     },
     {
       "start": "2026-12-11T14:30:00+00:00",
@@ -733,7 +798,8 @@
       "competition": "Shoot Out",
       "matched_keyword": "snooker",
       "description": "Verslag van de snooker Shoot Out.",
-      "category": "Snooker"
+      "category": "Snooker",
+      "rediffusion": false
     },
     {
       "start": "2026-12-11T19:30:00+00:00",
@@ -744,7 +810,8 @@
       "competition": "Shoot Out",
       "matched_keyword": "snooker",
       "description": "Verslag van de snooker Shoot Out.",
-      "category": "Snooker"
+      "category": "Snooker",
+      "rediffusion": false
     },
     {
       "start": "2026-12-12T00:30:00+00:00",
@@ -755,7 +822,8 @@
       "competition": "Shoot Out",
       "matched_keyword": "snooker",
       "description": "Verslag van het Shoot Out toernooi vanuit de Morningside Arena in Leicester.",
-      "category": "Snooker"
+      "category": "Snooker",
+      "rediffusion": true
     },
     {
       "start": "2026-12-12T02:30:00+00:00",
@@ -766,7 +834,8 @@
       "competition": "Shoot Out",
       "matched_keyword": "snooker",
       "description": "Verslag van het Shoot Out toernooi vanuit de Morningside Arena in Leicester.",
-      "category": "Snooker"
+      "category": "Snooker",
+      "rediffusion": true
     },
     {
       "start": "2026-12-12T04:00:00+00:00",
@@ -777,7 +846,8 @@
       "competition": "Shoot Out",
       "matched_keyword": "snooker",
       "description": "Verslag van het Shoot Out toernooi vanuit de Morningside Arena in Leicester.",
-      "category": "Snooker"
+      "category": "Snooker",
+      "rediffusion": true
     },
     {
       "start": "2026-12-12T06:00:00+00:00",
@@ -788,7 +858,8 @@
       "competition": "Shoot Out",
       "matched_keyword": "snooker",
       "description": "Verslag van het Shoot Out toernooi vanuit de Morningside Arena in Leicester.",
-      "category": "Snooker"
+      "category": "Snooker",
+      "rediffusion": true
     },
     {
       "start": "2026-12-12T14:30:00+00:00",
@@ -799,7 +870,8 @@
       "competition": "Shoot Out",
       "matched_keyword": "snooker",
       "description": "Verslag van de snooker Shoot Out.",
-      "category": "Snooker"
+      "category": "Snooker",
+      "rediffusion": false
     },
     {
       "start": "2026-12-12T19:30:00+00:00",
@@ -810,7 +882,8 @@
       "competition": "Shoot Out",
       "matched_keyword": "snooker",
       "description": "Verslag van de snooker Shoot Out.",
-      "category": "Snooker"
+      "category": "Snooker",
+      "rediffusion": false
     },
     {
       "start": "2026-12-12T21:00:00+00:00",
@@ -821,7 +894,8 @@
       "competition": "Shoot Out",
       "matched_keyword": "snooker",
       "description": "Verslag van de snooker Shoot Out.",
-      "category": "Snooker"
+      "category": "Snooker",
+      "rediffusion": false
     },
     {
       "start": "2026-12-12T22:00:00+00:00",
@@ -832,7 +906,8 @@
       "competition": "Shoot Out",
       "matched_keyword": "snooker",
       "description": "Verslag van de snooker Shoot Out.",
-      "category": "Snooker"
+      "category": "Snooker",
+      "rediffusion": false
     },
     {
       "start": "2026-12-12T22:30:00+00:00",
@@ -843,7 +918,8 @@
       "competition": "Shoot Out",
       "matched_keyword": "snooker",
       "description": "Verslag van de snooker Shoot Out.",
-      "category": "Snooker"
+      "category": "Snooker",
+      "rediffusion": false
     }
   ]
 }

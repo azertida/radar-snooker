@@ -568,6 +568,14 @@ function formatWhen(iso) {
   return `${day} ${date} ${month} · ${hh}h${mm}`;
 }
 
+function formatEnd(iso) {
+  if (!iso) return '';
+  const d = new Date(iso);
+  const hh = String(d.getHours()).padStart(2, '0');
+  const mm = String(d.getMinutes()).padStart(2, '0');
+  return ` → ${hh}h${mm}`;
+}
+
 function formatDateline(iso) {
   if (!iso) return 'Édition du —';
   const d = new Date(iso);
@@ -591,7 +599,7 @@ function renderCard(p) {
   return `
     <article class="card ${isSeen ? 'seen' : ''} ${p.rediffusion ? 'redif' : ''}" data-key="${escapeHtml(key)}">
       <div class="card-header">
-        <span class="card-when">${formatWhen(p.start)}</span>
+        <span class="card-when">${formatWhen(p.start)}${formatEnd(p.stop)}</span>
         <span class="card-tags">
           <span class="card-channel">${escapeHtml(p.channel || '—')}</span>${p.rediffusion ? '<span class="card-redif" title="Deviné d’après l’heure et les diffusions précédentes">rediffusion ?</span>' : ''}
         </span>

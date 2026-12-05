@@ -145,6 +145,15 @@ def resolve_channels(wanted, livechannels):
         else:
             missing.append(w["name"])
             print(f"   ✗ {w['name']} : introuvable chez Pickx")
+            # Diagnostic : chaînes Pickx dont le nom commence par le même mot
+            premier = normalize((w["name"].split() or [""])[0])
+            proches = [(cid, nom) for cid, nom in livechannels.items()
+                       if premier and normalize(nom).startswith(premier)]
+            if proches:
+                for cid, nom in proches:
+                    print(f"      ? candidat : {nom} -> ntv_id {cid}")
+            else:
+                print(f"      ? aucune chaîne Pickx ne commence par « {premier} »")
     return resolved, missing
 
 

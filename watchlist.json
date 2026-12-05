@@ -1,6 +1,6 @@
 {
   "type": "snooker",
-  "description": "Mots-clés de détection du snooker dans la grille EPG (titre, sous-titre, catégorie — pas la description). Édite cette liste pour affiner. Eurosport NL : les intitulés peuvent être en néerlandais (WK = Championnat du monde).",
+  "description": "Mots-clés de détection du snooker dans la grille EPG (titre, sous-titre, catégorie — pas la description). Édite cette liste pour affiner. Eurosport NL : les intitulés peuvent être en néerlandais (WK = Championnat du monde). « asie » : tournois dont le direct passe le matin en Belgique (sert à repérer les rediffusions).",
   "motscles": [
     "snooker"
   ],
@@ -31,5 +31,12 @@
     "championnats du monde": "Championnat du monde",
     "wereldkampioenschap": "Championnat du monde",
     "wk": "Championnat du monde"
-  }
+  },
+  "asie": [
+    "International Championship",
+    "Wuhan Open",
+    "China Open",
+    "Shanghai Masters",
+    "Xi'an Grand Prix"
+  ]
 }

@@ -292,6 +292,22 @@ body {
   color: var(--ink);
 }
 
+.card-tags {
+  display: inline-flex;
+  gap: 6px;
+  align-items: baseline;
+  flex-wrap: wrap;
+}
+
+.card-redif {
+  padding: 3px 8px;
+  font-size: 10px;
+  border: 1px dashed var(--rule);
+  opacity: 0.75;
+}
+
+.card.redif .card-title { opacity: 0.7; }
+
 .card-channel {
   border: 1px solid var(--rule);
   padding: 3px 8px;
@@ -490,6 +506,10 @@ body {
       <button class="toggle-btn" id="sort-comp" type="button">Par compétition</button>
     </div>
     <label class="checkbox-toggle">
+      <input type="checkbox" id="direct-only">
+      Direct seulement
+    </label>
+    <label class="checkbox-toggle">
       <input type="checkbox" id="hide-seen">
       Cacher les vus
     </label>
@@ -500,7 +520,7 @@ body {
   </div>
 
   <footer class="colophon">
-    données pickx · via iptv-org/epg<br>
+    données pickx<br>
     mis à jour quotidiennement
   </footer>
 
@@ -514,6 +534,11 @@ const state = {
   data: null,
   sort: 'date',           // 'date' | 'comp'
   hideSeen: false,
+  // Rediffusions probables cachées par défaut ; choix mémorisé
+  directOnly: (() => {
+    try { return localStorage.getItem('radar-snooker-direct') !== 'non'; }
+    catch (e) { return true; }
+  })(),
   seen: new Set(JSON.parse(localStorage.getItem('radar-snooker-seen') || '[]'))
 };
 
@@ -564,10 +589,12 @@ function renderCard(p) {
   const isSeen = state.seen.has(key);
 
   return `
-    <article class="card ${isSeen ? 'seen' : ''}" data-key="${escapeHtml(key)}">
+    <article class="card ${isSeen ? 'seen' : ''} ${p.rediffusion ? 'redif' : ''}" data-key="${escapeHtml(key)}">
       <div class="card-header">
         <span class="card-when">${formatWhen(p.start)}</span>
-        <span class="card-channel">${escapeHtml(p.channel || '—')}</span>
+        <span class="card-tags">
+          <span class="card-channel">${escapeHtml(p.channel || '—')}</span>${p.rediffusion ? '<span class="card-redif" title="Deviné d’après l’heure et les diffusions précédentes">rediffusion ?</span>' : ''}
+        </span>
       </div>
       <h2 class="card-title">${escapeHtml(p.title || 'Sans titre')}</h2>
       ${p.subtitle ? `<p class="card-subtitle">${escapeHtml(p.subtitle)}</p>` : ''}
@@ -627,6 +654,10 @@ function render() {
     return new Date(p.stop) > now;
   });
   
+  if (state.directOnly) {
+    programmes = programmes.filter(p => !p.rediffusion);
+  }
+
   if (state.hideSeen) {
     programmes = programmes.filter(p => !state.seen.has(seenKey(p)));
   }
@@ -636,8 +667,8 @@ function render() {
       // Filtered out
       content.innerHTML = `
         <div class="empty">
-          <h2 class="empty-title">Tout est vu</h2>
-          <p class="empty-text">Décochez « Cacher les vus » pour retrouver les diffusions.</p>
+          <h2 class="empty-title">Rien à afficher</h2>
+          <p class="empty-text">Décochez « Direct seulement » ou « Cacher les vus » pour retrouver les diffusions.</p>
         </div>`;
     } else {
       content.innerHTML = `
@@ -662,8 +693,10 @@ function renderMeta() {
     meta.textContent = '—';
     return;
   }
-  const count = (state.data.programmes || []).length;
-  meta.textContent = `${count} diffusion${count > 1 ? 's' : ''} · ${state.data.keywords_size || 0} mots-clés`;
+  const all = state.data.programmes || [];
+  const count = all.length;
+  const direct = all.filter(p => !p.rediffusion).length;
+  meta.textContent = `${count} diffusion${count > 1 ? 's' : ''} · dont ${direct} en direct (probable)`;
   $('#dateline').textContent = formatDateline(state.data.generated_at);
 }
 
@@ -711,6 +744,13 @@ $('#sort-comp').addEventListener('click', () => {
   state.sort = 'comp';
   $('#sort-comp').classList.add('active');
   $('#sort-date').classList.remove('active');
+  render();
+});
+
+$('#direct-only').checked = state.directOnly;
+$('#direct-only').addEventListener('change', e => {
+  state.directOnly = e.target.checked;
+  try { localStorage.setItem('radar-snooker-direct', state.directOnly ? 'oui' : 'non'); } catch (err) {}
   render();
 });
 

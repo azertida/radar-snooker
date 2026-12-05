@@ -14,6 +14,7 @@ import argparse
 import json
 import sys
 from datetime import datetime, timezone
+from zoneinfo import ZoneInfo
 
 
 from xml.etree import ElementTree as ET
@@ -37,7 +38,43 @@ def load_watchlist(path="watchlist.json"):
     motscles = [m.strip().lower() for m in motscles if m.strip()]
     competitions = data.get("competitions", {})
     competitions = {k.strip().lower(): v for k, v in competitions.items()}
-    return motscles, competitions
+    asie = set(data.get("asie", []))
+    return motscles, competitions, asie
+
+
+# ------------------------------------------------------------
+# Rediffusions probables
+# ------------------------------------------------------------
+# Pickx ne distingue pas le direct de la reprise : même titre, même
+# sous-titre. On devine avec deux règles, en heure belge :
+#   1. Heure de début hors de la plage où le tournoi se joue en direct
+#      (Europe : 10 h–24 h ; tournois en Asie : 4 h–16 h).
+#   2. Même titre + sous-titre déjà diffusé un jour précédent.
+#   3. Une fois un intitulé repéré comme rediffusion, la suite l'est aussi.
+# Les sessions d'après-midi et du soir d'un même jour restent « direct ».
+TZ_BRUXELLES = ZoneInfo("Europe/Brussels")
+PLAGE_DIRECT = {"europe": (10, 24), "asie": (4, 16)}
+
+
+def marquer_rediffusions(programmes, asie):
+    premier_jour = {}
+    deja_redif = set()
+    for p in programmes:  # déjà triés par date de début
+        if not p["start"]:
+            p["rediffusion"] = False
+            continue
+        local = datetime.fromisoformat(p["start"]).astimezone(TZ_BRUXELLES)
+        debut, fin = PLAGE_DIRECT["asie" if p["competition"] in asie else "europe"]
+        hors_plage = not (debut <= local.hour < fin)
+
+        cle = (p["title"].lower(), p["subtitle"].lower())
+        jour = local.date()
+        deja_vu = cle in premier_jour and premier_jour[cle] < jour
+        premier_jour.setdefault(cle, jour)
+
+        p["rediffusion"] = hors_plage or deja_vu or cle in deja_redif
+        if p["rediffusion"]:
+            deja_redif.add(cle)
 
 
 def parse_datetime(dt_string):
@@ -163,10 +200,13 @@ def main():
     parser.add_argument("--output", default="radar.json", help="Fichier JSON de sortie")
     args = parser.parse_args()
 
-    motscles, competitions = load_watchlist(args.watchlist)
+    motscles, competitions, asie = load_watchlist(args.watchlist)
     print(f"Mots-cles : {len(motscles)}", file=sys.stderr)
 
     matches = extract_programmes(args.source, motscles, competitions)
+    marquer_rediffusions(matches, asie)
+    n_redif = sum(1 for m in matches if m.get("rediffusion"))
+    print(f"Rediffusions probables : {n_redif} / {len(matches)}", file=sys.stderr)
 
     # Calcul de la fenêtre temporelle observée
     if matches:

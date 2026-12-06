@@ -1,110 +1,14 @@
 {
-  "generated_at": "2026-12-05T20:09:21.497294+00:00",
-  "window_start": "2026-12-05",
-  "window_end": "2026-12-12",
+  "generated_at": "2026-12-06T14:40:26.399529+00:00",
+  "window_start": "2026-12-06",
+  "window_end": "2026-12-13",
   "source": "Pickx via iptv-org/epg",
   "keywords_size": 1,
   "keywords": [
     "snooker"
   ],
-  "count": 76,
+  "count": 73,
   "programmes": [
-    {
-      "start": "2026-12-05T00:30:00+00:00",
-      "stop": "2026-12-05T03:00:00+00:00",
-      "channel": "Eurosport 1",
-      "title": "Snooker: UK Championships",
-      "subtitle": "Kwartfinale",
-      "competition": "UK Championship",
-      "matched_keyword": "snooker",
-      "description": "Wie volgt Neil Robertson op als winnaar van het UK Championship in het Barbican Centre?",
-      "category": "Snooker",
-      "rediffusion": true
-    },
-    {
-      "start": "2026-12-05T03:00:00+00:00",
-      "stop": "2026-12-05T05:30:00+00:00",
-      "channel": "Eurosport 2",
-      "title": "Snooker: UK Championships",
-      "subtitle": "Kwartfinale",
-      "competition": "UK Championship",
-      "matched_keyword": "snooker",
-      "description": "Wie volgt Neil Robertson op als winnaar van het UK Championship in het Barbican Centre?",
-      "category": "Snooker",
-      "rediffusion": true
-    },
-    {
-      "start": "2026-12-05T05:30:00+00:00",
-      "stop": "2026-12-05T07:30:00+00:00",
-      "channel": "Eurosport 1",
-      "title": "Snooker: UK Championships",
-      "subtitle": "Kwartfinale",
-      "competition": "UK Championship",
-      "matched_keyword": "snooker",
-      "description": "Wie volgt Neil Robertson op als winnaar van het UK Championship in het Barbican Centre?",
-      "category": "Snooker",
-      "rediffusion": true
-    },
-    {
-      "start": "2026-12-05T07:30:00+00:00",
-      "stop": "2026-12-05T10:00:00+00:00",
-      "channel": "Eurosport 2",
-      "title": "Snooker: UK Championships",
-      "subtitle": "Kwartfinale",
-      "competition": "UK Championship",
-      "matched_keyword": "snooker",
-      "description": "Wie volgt Neil Robertson op als winnaar van het UK Championship in het Barbican Centre?",
-      "category": "Snooker",
-      "rediffusion": true
-    },
-    {
-      "start": "2026-12-05T13:00:00+00:00",
-      "stop": "2026-12-05T16:30:00+00:00",
-      "channel": "BBC One",
-      "title": "Snooker: UK Championship",
-      "subtitle": "Day 8, Afternoon",
-      "competition": "UK Championship",
-      "matched_keyword": "snooker",
-      "description": "Live coverage from day 8 of the 2026 UK Snooker Championship.",
-      "category": "Snooker",
-      "rediffusion": false
-    },
-    {
-      "start": "2026-12-05T14:15:00+00:00",
-      "stop": "2026-12-05T16:30:00+00:00",
-      "channel": "Eurosport 1",
-      "title": "Snooker: UK Championships",
-      "subtitle": "Halve Finale",
-      "competition": "UK Championship",
-      "matched_keyword": "snooker",
-      "description": "Liveverslag van het UK Championship, het eerste Triple Crown-toernooi van het snookerseizoen.",
-      "category": "Snooker",
-      "rediffusion": false
-    },
-    {
-      "start": "2026-12-05T19:00:00+00:00",
-      "stop": "2026-12-05T22:30:00+00:00",
-      "channel": "Eurosport 1",
-      "title": "Snooker: UK Championships",
-      "subtitle": "Halve Finale",
-      "competition": "UK Championship",
-      "matched_keyword": "snooker",
-      "description": "Liveverslag van het UK Championship, het eerste Triple Crown-toernooi van het snookerseizoen.",
-      "category": "Snooker",
-      "rediffusion": false
-    },
-    {
-      "start": "2026-12-05T19:30:00+00:00",
-      "stop": "2026-12-05T22:00:00+00:00",
-      "channel": "BBC Two",
-      "title": "Snooker: UK Championship",
-      "subtitle": "Day 8, Evening",
-      "competition": "UK Championship",
-      "matched_keyword": "snooker",
-      "description": "Live coverage from day 8 of the 2026 UK Snooker Championship.",
-      "category": "Snooker",
-      "rediffusion": false
-    },
     {
       "start": "2026-12-06T00:30:00+00:00",
       "stop": "2026-12-06T03:00:00+00:00",
@@ -920,6 +824,66 @@
       "description": "Verslag van de snooker Shoot Out.",
       "category": "Snooker",
       "rediffusion": false
+    },
+    {
+      "start": "2026-12-13T00:30:00+00:00",
+      "stop": "2026-12-13T02:30:00+00:00",
+      "channel": "Eurosport 1",
+      "title": "Snooker: Shoot Out",
+      "subtitle": "Finale",
+      "competition": "Shoot Out",
+      "matched_keyword": "snooker",
+      "description": "Verslag van het Shoot Out toernooi vanuit de Morningside Arena in Leicester.",
+      "category": "Snooker",
+      "rediffusion": true
+    },
+    {
+      "start": "2026-12-13T04:30:00+00:00",
+      "stop": "2026-12-13T06:00:00+00:00",
+      "channel": "Eurosport 1",
+      "title": "Snooker: Shoot Out",
+      "subtitle": "Finale",
+      "competition": "Shoot Out",
+      "matched_keyword": "snooker",
+      "description": "Verslag van het Shoot Out toernooi vanuit de Morningside Arena in Leicester.",
+      "category": "Snooker",
+      "rediffusion": true
+    },
+    {
+      "start": "2026-12-13T06:00:00+00:00",
+      "stop": "2026-12-13T07:15:00+00:00",
+      "channel": "Eurosport 2",
+      "title": "Snooker: Shoot Out",
+      "subtitle": "Finale",
+      "competition": "Shoot Out",
+      "matched_keyword": "snooker",
+      "description": "Verslag van het Shoot Out toernooi vanuit de Morningside Arena in Leicester.",
+      "category": "Snooker",
+      "rediffusion": true
+    },
+    {
+      "start": "2026-12-13T11:00:00+00:00",
+      "stop": "2026-12-13T12:00:00+00:00",
+      "channel": "Eurosport 2",
+      "title": "Snooker: Shoot Out",
+      "subtitle": "Finale",
+      "competition": "Shoot Out",
+      "matched_keyword": "snooker",
+      "description": "Verslag van het Shoot Out toernooi vanuit de Morningside Arena in Leicester.",
+      "category": "Snooker",
+      "rediffusion": true
+    },
+    {
+      "start": "2026-12-13T14:00:00+00:00",
+      "stop": "2026-12-13T15:30:00+00:00",
+      "channel": "Eurosport 2",
+      "title": "Snooker: Shoot Out",
+      "subtitle": "Finale",
+      "competition": "Shoot Out",
+      "matched_keyword": "snooker",
+      "description": "Verslag van het Shoot Out toernooi vanuit de Morningside Arena in Leicester.",
+      "category": "Snooker",
+      "rediffusion": true
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T19:23:55.852357+00:00",
+  "generated_at": "2026-12-10T00:00:08.653215+00:00",
   "window_start": "2026-12-08",
   "window_end": "2026-12-16",
   "source": "Pickx via iptv-org/epg",
@@ -7,7 +7,7 @@
   "keywords": [
     "snooker"
   ],
-  "count": 62,
+  "count": 53,
   "programmes": [
     {
       "start": "2026-12-08T23:00:00+00:00",
@@ -128,114 +128,6 @@
       "description": "Verslag van de snooker Shoot Out.",
       "category": "Snooker",
       "rediffusion": false
-    },
-    {
-      "start": "2026-12-10T00:30:00+00:00",
-      "stop": "2026-12-10T02:30:00+00:00",
-      "channel": "Eurosport 1",
-      "title": "Snooker: Shoot Out",
-      "subtitle": "Ronde 1",
-      "competition": "Shoot Out",
-      "matched_keyword": "snooker",
-      "description": "Verslag van het Shoot Out toernooi vanuit de Morningside Arena in Leicester.",
-      "category": "Snooker",
-      "rediffusion": true
-    },
-    {
-      "start": "2026-12-10T02:30:00+00:00",
-      "stop": "2026-12-10T04:00:00+00:00",
-      "channel": "Eurosport 2",
-      "title": "Snooker: Shoot Out",
-      "subtitle": "Ronde 1",
-      "competition": "Shoot Out",
-      "matched_keyword": "snooker",
-      "description": "Verslag van het Shoot Out toernooi vanuit de Morningside Arena in Leicester.",
-      "category": "Snooker",
-      "rediffusion": true
-    },
-    {
-      "start": "2026-12-10T04:00:00+00:00",
-      "stop": "2026-12-10T06:00:00+00:00",
-      "channel": "Eurosport 1",
-      "title": "Snooker: Shoot Out",
-      "subtitle": "Ronde 1",
-      "competition": "Shoot Out",
-      "matched_keyword": "snooker",
-      "description": "Verslag van het Shoot Out toernooi vanuit de Morningside Arena in Leicester.",
-      "category": "Snooker",
-      "rediffusion": true
-    },
-    {
-      "start": "2026-12-10T06:00:00+00:00",
-      "stop": "2026-12-10T07:30:00+00:00",
-      "channel": "Eurosport 2",
-      "title": "Snooker: Shoot Out",
-      "subtitle": "Ronde 1",
-      "competition": "Shoot Out",
-      "matched_keyword": "snooker",
-      "description": "Verslag van het Shoot Out toernooi vanuit de Morningside Arena in Leicester.",
-      "category": "Snooker",
-      "rediffusion": true
-    },
-    {
-      "start": "2026-12-10T07:30:00+00:00",
-      "stop": "2026-12-10T09:00:00+00:00",
-      "channel": "Eurosport 1",
-      "title": "Snooker: Shoot Out",
-      "subtitle": "Ronde 1",
-      "competition": "Shoot Out",
-      "matched_keyword": "snooker",
-      "description": "Verslag van het Shoot Out toernooi vanuit de Morningside Arena in Leicester.",
-      "category": "Snooker",
-      "rediffusion": true
-    },
-    {
-      "start": "2026-12-10T09:00:00+00:00",
-      "stop": "2026-12-10T09:50:00+00:00",
-      "channel": "Eurosport 2",
-      "title": "Snooker: Shoot Out",
-      "subtitle": "Ronde 1",
-      "competition": "Shoot Out",
-      "matched_keyword": "snooker",
-      "description": "Verslag van het Shoot Out toernooi vanuit de Morningside Arena in Leicester.",
-      "category": "Snooker",
-      "rediffusion": true
-    },
-    {
-      "start": "2026-12-10T13:00:00+00:00",
-      "stop": "2026-12-10T17:00:00+00:00",
-      "channel": "Eurosport 2",
-      "title": "Snooker: Shoot Out",
-      "subtitle": "Ronde 1",
-      "competition": "Shoot Out",
-      "matched_keyword": "snooker",
-      "description": "Verslag van de snooker Shoot Out.",
-      "category": "Snooker",
-      "rediffusion": true
-    },
-    {
-      "start": "2026-12-10T14:35:00+00:00",
-      "stop": "2026-12-10T17:00:00+00:00",
-      "channel": "Eurosport 1",
-      "title": "Snooker: Shoot Out",
-      "subtitle": "Ronde 1",
-      "competition": "Shoot Out",
-      "matched_keyword": "snooker",
-      "description": "Verslag van de snooker Shoot Out.",
-      "category": "Snooker",
-      "rediffusion": true
-    },
-    {
-      "start": "2026-12-10T19:00:00+00:00",
-      "stop": "2026-12-10T23:00:00+00:00",
-      "channel": "Eurosport 1",
-      "title": "Snooker: Shoot Out",
-      "subtitle": "Ronde 1",
-      "competition": "Shoot Out",
-      "matched_keyword": "snooker",
-      "description": "Verslag van de snooker Shoot Out.",
-      "category": "Snooker",
-      "rediffusion": true
     },
     {
       "start": "2026-12-11T00:30:00+00:00",

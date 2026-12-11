@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-11T02:32:36.763752+00:00",
+  "generated_at": "2026-12-11T22:21:51.898285+00:00",
   "window_start": "2026-12-11",
-  "window_end": "2026-12-17",
+  "window_end": "2026-12-18",
   "source": "Pickx via iptv-org/epg",
   "keywords_size": 1,
   "keywords": [
     "snooker"
   ],
-  "count": 51,
+  "count": 59,
   "programmes": [
     {
       "start": "2026-12-11T00:30:00+00:00",
-      "stop": "2026-12-11T02:30:00+00:00",
+      "stop": "2026-12-11T02:31:00+00:00",
       "channel": "Eurosport 1",
       "title": "Snooker: Shoot Out",
       "subtitle": "Ronde 1",
@@ -22,8 +22,8 @@
       "rediffusion": true
     },
     {
-      "start": "2026-12-11T02:30:00+00:00",
-      "stop": "2026-12-11T04:00:00+00:00",
+      "start": "2026-12-11T02:25:00+00:00",
+      "stop": "2026-12-11T04:04:00+00:00",
       "channel": "Eurosport 2",
       "title": "Snooker: Shoot Out",
       "subtitle": "Ronde 1",
@@ -35,7 +35,7 @@
     },
     {
       "start": "2026-12-11T04:00:00+00:00",
-      "stop": "2026-12-11T06:00:00+00:00",
+      "stop": "2026-12-11T05:59:00+00:00",
       "channel": "Eurosport 1",
       "title": "Snooker: Shoot Out",
       "subtitle": "Ronde 1",
@@ -46,8 +46,8 @@
       "rediffusion": true
     },
     {
-      "start": "2026-12-11T06:00:00+00:00",
-      "stop": "2026-12-11T07:50:00+00:00",
+      "start": "2026-12-11T05:58:00+00:00",
+      "stop": "2026-12-11T07:51:00+00:00",
       "channel": "Eurosport 2",
       "title": "Snooker: Shoot Out",
       "subtitle": "Ronde 1",
@@ -226,7 +226,7 @@
       "rediffusion": true
     },
     {
-      "start": "2026-12-13T11:00:00+00:00",
+      "start": "2026-12-13T11:10:00+00:00",
       "stop": "2026-12-13T12:00:00+00:00",
       "channel": "Eurosport 2",
       "title": "Snooker: Shoot Out",
@@ -238,7 +238,7 @@
       "rediffusion": true
     },
     {
-      "start": "2026-12-13T14:15:00+00:00",
+      "start": "2026-12-13T14:20:00+00:00",
       "stop": "2026-12-13T15:30:00+00:00",
       "channel": "Eurosport 2",
       "title": "Snooker: Shoot Out",
@@ -575,7 +575,7 @@
     },
     {
       "start": "2026-12-17T09:00:00+00:00",
-      "stop": "2026-12-17T11:50:00+00:00",
+      "stop": "2026-12-17T11:30:00+00:00",
       "channel": "Eurosport 2",
       "title": "Snooker: Scottish Open",
       "subtitle": "Ronde 2",
@@ -615,6 +615,102 @@
       "channel": "Eurosport 1",
       "title": "Snooker: Scottish Open",
       "subtitle": "Ronde 3",
+      "competition": "Scottish Open",
+      "matched_keyword": "snooker",
+      "description": "Verslag van de Scottish Open.",
+      "category": "Snooker",
+      "rediffusion": false
+    },
+    {
+      "start": "2026-12-18T00:30:00+00:00",
+      "stop": "2026-12-18T02:00:00+00:00",
+      "channel": "Eurosport 2",
+      "title": "Snooker: Scottish Open",
+      "subtitle": "Ronde 3",
+      "competition": "Scottish Open",
+      "matched_keyword": "snooker",
+      "description": "Liveverslag van de Scottish Open. Het tweede Home Nations Series toernooi van het seizoen wordt gehouden in Edinburgh.",
+      "category": "Snooker",
+      "rediffusion": true
+    },
+    {
+      "start": "2026-12-18T02:00:00+00:00",
+      "stop": "2026-12-18T04:00:00+00:00",
+      "channel": "Eurosport 1",
+      "title": "Snooker: Scottish Open",
+      "subtitle": "Ronde 3",
+      "competition": "Scottish Open",
+      "matched_keyword": "snooker",
+      "description": "Liveverslag van de Scottish Open. Het tweede Home Nations Series toernooi van het seizoen wordt gehouden in Edinburgh.",
+      "category": "Snooker",
+      "rediffusion": true
+    },
+    {
+      "start": "2026-12-18T04:00:00+00:00",
+      "stop": "2026-12-18T07:00:00+00:00",
+      "channel": "Eurosport 2",
+      "title": "Snooker: Scottish Open",
+      "subtitle": "Ronde 3",
+      "competition": "Scottish Open",
+      "matched_keyword": "snooker",
+      "description": "Liveverslag van de Scottish Open. Het tweede Home Nations Series toernooi van het seizoen wordt gehouden in Edinburgh.",
+      "category": "Snooker",
+      "rediffusion": true
+    },
+    {
+      "start": "2026-12-18T07:30:00+00:00",
+      "stop": "2026-12-18T08:30:00+00:00",
+      "channel": "Eurosport 1",
+      "title": "Snooker: Scottish Open",
+      "subtitle": "Ronde 3",
+      "competition": "Scottish Open",
+      "matched_keyword": "snooker",
+      "description": "Liveverslag van de Scottish Open. Het tweede Home Nations Series toernooi van het seizoen wordt gehouden in Edinburgh.",
+      "category": "Snooker",
+      "rediffusion": true
+    },
+    {
+      "start": "2026-12-18T09:00:00+00:00",
+      "stop": "2026-12-18T10:50:00+00:00",
+      "channel": "Eurosport 2",
+      "title": "Snooker: Scottish Open",
+      "subtitle": "Ronde 3",
+      "competition": "Scottish Open",
+      "matched_keyword": "snooker",
+      "description": "Liveverslag van de Scottish Open. Het tweede Home Nations Series toernooi van het seizoen wordt gehouden in Edinburgh.",
+      "category": "Snooker",
+      "rediffusion": true
+    },
+    {
+      "start": "2026-12-18T12:30:00+00:00",
+      "stop": "2026-12-18T13:00:00+00:00",
+      "channel": "Eurosport 1",
+      "title": "Snooker: Scottish Open",
+      "subtitle": "Ronde 3",
+      "competition": "Scottish Open",
+      "matched_keyword": "snooker",
+      "description": "Liveverslag van de Scottish Open. Het tweede Home Nations Series toernooi van het seizoen wordt gehouden in Edinburgh.",
+      "category": "Snooker",
+      "rediffusion": true
+    },
+    {
+      "start": "2026-12-18T13:00:00+00:00",
+      "stop": "2026-12-18T16:30:00+00:00",
+      "channel": "Eurosport 1",
+      "title": "Snooker: Scottish Open",
+      "subtitle": "Kwartfinale",
+      "competition": "Scottish Open",
+      "matched_keyword": "snooker",
+      "description": "Verslag van de Scottish Open.",
+      "category": "Snooker",
+      "rediffusion": false
+    },
+    {
+      "start": "2026-12-18T19:00:00+00:00",
+      "stop": "2026-12-18T22:30:00+00:00",
+      "channel": "Eurosport 1",
+      "title": "Snooker: Scottish Open",
+      "subtitle": "Kwartfinale",
       "competition": "Scottish Open",
       "matched_keyword": "snooker",
       "description": "Verslag van de Scottish Open.",

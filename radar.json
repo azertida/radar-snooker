@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-12T02:23:22.831340+00:00",
+  "generated_at": "2026-12-12T21:00:35.106979+00:00",
   "window_start": "2026-12-12",
-  "window_end": "2026-12-18",
+  "window_end": "2026-12-19",
   "source": "Pickx via iptv-org/epg",
   "keywords_size": 1,
   "keywords": [
     "snooker"
   ],
-  "count": 53,
+  "count": 59,
   "programmes": [
     {
       "start": "2026-12-12T00:30:00+00:00",
@@ -639,6 +639,78 @@
       "channel": "Eurosport 1",
       "title": "Snooker: Scottish Open",
       "subtitle": "Kwartfinale",
+      "competition": "Scottish Open",
+      "matched_keyword": "snooker",
+      "description": "Verslag van de Scottish Open.",
+      "category": "Snooker",
+      "rediffusion": false
+    },
+    {
+      "start": "2026-12-19T00:30:00+00:00",
+      "stop": "2026-12-19T02:00:00+00:00",
+      "channel": "Eurosport 2",
+      "title": "Snooker Scottish Open",
+      "subtitle": "Kwartfinale",
+      "competition": "Scottish Open",
+      "matched_keyword": "snooker",
+      "description": "Liveverslag van de Scottish Open. Het tweede Home Nations Series toernooi van het seizoen wordt gehouden in Edinburgh.",
+      "category": "Snooker",
+      "rediffusion": true
+    },
+    {
+      "start": "2026-12-19T02:00:00+00:00",
+      "stop": "2026-12-19T04:00:00+00:00",
+      "channel": "Eurosport 1",
+      "title": "Snooker Scottish Open",
+      "subtitle": "Kwartfinale",
+      "competition": "Scottish Open",
+      "matched_keyword": "snooker",
+      "description": "Liveverslag van de Scottish Open. Het tweede Home Nations Series toernooi van het seizoen wordt gehouden in Edinburgh.",
+      "category": "Snooker",
+      "rediffusion": true
+    },
+    {
+      "start": "2026-12-19T04:00:00+00:00",
+      "stop": "2026-12-19T07:00:00+00:00",
+      "channel": "Eurosport 2",
+      "title": "Snooker Scottish Open",
+      "subtitle": "Kwartfinale",
+      "competition": "Scottish Open",
+      "matched_keyword": "snooker",
+      "description": "Liveverslag van de Scottish Open. Het tweede Home Nations Series toernooi van het seizoen wordt gehouden in Edinburgh.",
+      "category": "Snooker",
+      "rediffusion": true
+    },
+    {
+      "start": "2026-12-19T13:00:00+00:00",
+      "stop": "2026-12-19T16:30:00+00:00",
+      "channel": "Eurosport 1",
+      "title": "Snooker: Scottish Open",
+      "subtitle": "Halve Finale",
+      "competition": "Scottish Open",
+      "matched_keyword": "snooker",
+      "description": "Verslag van de Scottish Open.",
+      "category": "Snooker",
+      "rediffusion": false
+    },
+    {
+      "start": "2026-12-19T18:00:00+00:00",
+      "stop": "2026-12-19T19:00:00+00:00",
+      "channel": "Eurosport 1",
+      "title": "Snooker Scottish Open",
+      "subtitle": "Halve Finale",
+      "competition": "Scottish Open",
+      "matched_keyword": "snooker",
+      "description": "Liveverslag van de Scottish Open. Het tweede Home Nations Series toernooi van het seizoen wordt gehouden in Edinburgh.",
+      "category": "Snooker",
+      "rediffusion": false
+    },
+    {
+      "start": "2026-12-19T19:00:00+00:00",
+      "stop": "2026-12-19T22:30:00+00:00",
+      "channel": "Eurosport 1",
+      "title": "Snooker: Scottish Open",
+      "subtitle": "Halve Finale",
       "competition": "Scottish Open",
       "matched_keyword": "snooker",
       "description": "Verslag van de Scottish Open.",

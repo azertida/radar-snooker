@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-13T01:06:10.624818+00:00",
+  "generated_at": "2026-12-13T20:19:03.916388+00:00",
   "window_start": "2026-12-13",
-  "window_end": "2026-12-19",
+  "window_end": "2026-12-20",
   "source": "Pickx via iptv-org/epg",
   "keywords_size": 1,
   "keywords": [
     "snooker"
   ],
-  "count": 50,
+  "count": 56,
   "programmes": [
     {
       "start": "2026-12-13T00:30:00+00:00",
@@ -608,6 +608,78 @@
       "description": "Verslag van de Scottish Open.",
       "category": "Snooker",
       "rediffusion": false
+    },
+    {
+      "start": "2026-12-20T00:30:00+00:00",
+      "stop": "2026-12-20T02:00:00+00:00",
+      "channel": "Eurosport 2",
+      "title": "Snooker Scottish Open",
+      "subtitle": "Halve Finale",
+      "competition": "Scottish Open",
+      "matched_keyword": "snooker",
+      "description": "Liveverslag van de Scottish Open. Het tweede Home Nations Series toernooi van het seizoen wordt gehouden in Edinburgh.",
+      "category": "Snooker",
+      "rediffusion": true
+    },
+    {
+      "start": "2026-12-20T02:00:00+00:00",
+      "stop": "2026-12-20T04:00:00+00:00",
+      "channel": "Eurosport 1",
+      "title": "Snooker Scottish Open",
+      "subtitle": "Halve Finale",
+      "competition": "Scottish Open",
+      "matched_keyword": "snooker",
+      "description": "Liveverslag van de Scottish Open. Het tweede Home Nations Series toernooi van het seizoen wordt gehouden in Edinburgh.",
+      "category": "Snooker",
+      "rediffusion": true
+    },
+    {
+      "start": "2026-12-20T04:00:00+00:00",
+      "stop": "2026-12-20T07:00:00+00:00",
+      "channel": "Eurosport 2",
+      "title": "Snooker Scottish Open",
+      "subtitle": "Halve Finale",
+      "competition": "Scottish Open",
+      "matched_keyword": "snooker",
+      "description": "Liveverslag van de Scottish Open. Het tweede Home Nations Series toernooi van het seizoen wordt gehouden in Edinburgh.",
+      "category": "Snooker",
+      "rediffusion": true
+    },
+    {
+      "start": "2026-12-20T13:30:00+00:00",
+      "stop": "2026-12-20T16:00:00+00:00",
+      "channel": "Eurosport 1",
+      "title": "Snooker: Scottish Open",
+      "subtitle": "Finale",
+      "competition": "Scottish Open",
+      "matched_keyword": "snooker",
+      "description": "Verslag van de Scottish Open.",
+      "category": "Snooker",
+      "rediffusion": false
+    },
+    {
+      "start": "2026-12-20T19:00:00+00:00",
+      "stop": "2026-12-20T22:00:00+00:00",
+      "channel": "Eurosport 1",
+      "title": "Snooker: Scottish Open",
+      "subtitle": "Finale",
+      "competition": "Scottish Open",
+      "matched_keyword": "snooker",
+      "description": "Verslag van de Scottish Open.",
+      "category": "Snooker",
+      "rediffusion": false
+    },
+    {
+      "start": "2026-12-20T23:00:00+00:00",
+      "stop": "2026-12-21T01:00:00+00:00",
+      "channel": "Eurosport 2",
+      "title": "Snooker: Scottish Open",
+      "subtitle": "Finale",
+      "competition": "Scottish Open",
+      "matched_keyword": "snooker",
+      "description": "Volg de Scottish Open vanuit Venue Cymru van 6 tot 12 december live!",
+      "category": "Snooker",
+      "rediffusion": true
     }
   ]
 }

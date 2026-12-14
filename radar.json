@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-14T00:46:14.583536+00:00",
+  "generated_at": "2026-12-14T23:19:23.328146+00:00",
   "window_start": "2026-12-14",
-  "window_end": "2026-12-20",
+  "window_end": "2026-12-21",
   "source": "Pickx via iptv-org/epg",
   "keywords_size": 1,
   "keywords": [
     "snooker"
   ],
-  "count": 51,
+  "count": 59,
   "programmes": [
     {
-      "start": "2026-12-14T07:30:00+00:00",
-      "stop": "2026-12-14T09:00:00+00:00",
+      "start": "2026-12-14T07:34:00+00:00",
+      "stop": "2026-12-14T09:02:00+00:00",
       "channel": "Eurosport 1",
       "title": "Snooker: Shoot Out",
       "subtitle": "Finale",
@@ -22,7 +22,7 @@
       "rediffusion": true
     },
     {
-      "start": "2026-12-14T09:00:00+00:00",
+      "start": "2026-12-14T08:54:00+00:00",
       "stop": "2026-12-14T11:00:00+00:00",
       "channel": "Eurosport 2",
       "title": "Snooker: Shoot Out",
@@ -618,6 +618,102 @@
       "competition": "Scottish Open",
       "matched_keyword": "snooker",
       "description": "Volg de Scottish Open vanuit Venue Cymru van 6 tot 12 december live!",
+      "category": "Snooker",
+      "rediffusion": true
+    },
+    {
+      "start": "2026-12-21T02:00:00+00:00",
+      "stop": "2026-12-21T04:00:00+00:00",
+      "channel": "Eurosport 1",
+      "title": "Snooker: Scottish Open",
+      "subtitle": "Finale",
+      "competition": "Scottish Open",
+      "matched_keyword": "snooker",
+      "description": "Volg de Scottish Open vanuit Venue Cymru van 6 tot 12 december live!",
+      "category": "Snooker",
+      "rediffusion": true
+    },
+    {
+      "start": "2026-12-21T04:00:00+00:00",
+      "stop": "2026-12-21T06:00:00+00:00",
+      "channel": "Eurosport 2",
+      "title": "Snooker: Scottish Open",
+      "subtitle": "Finale",
+      "competition": "Scottish Open",
+      "matched_keyword": "snooker",
+      "description": "Volg de Scottish Open vanuit Venue Cymru van 6 tot 12 december live!",
+      "category": "Snooker",
+      "rediffusion": true
+    },
+    {
+      "start": "2026-12-21T07:30:00+00:00",
+      "stop": "2026-12-21T09:00:00+00:00",
+      "channel": "Eurosport 1",
+      "title": "Snooker: Scottish Open",
+      "subtitle": "Finale",
+      "competition": "Scottish Open",
+      "matched_keyword": "snooker",
+      "description": "Volg de Scottish Open vanuit Venue Cymru van 6 tot 12 december live!",
+      "category": "Snooker",
+      "rediffusion": true
+    },
+    {
+      "start": "2026-12-21T09:00:00+00:00",
+      "stop": "2026-12-21T11:00:00+00:00",
+      "channel": "Eurosport 2",
+      "title": "Snooker: Scottish Open",
+      "subtitle": "Finale",
+      "competition": "Scottish Open",
+      "matched_keyword": "snooker",
+      "description": "Volg de Scottish Open vanuit Venue Cymru van 6 tot 12 december live!",
+      "category": "Snooker",
+      "rediffusion": true
+    },
+    {
+      "start": "2026-12-21T11:00:00+00:00",
+      "stop": "2026-12-21T13:00:00+00:00",
+      "channel": "Eurosport 1",
+      "title": "Snooker: Scottish Open",
+      "subtitle": "Finale",
+      "competition": "Scottish Open",
+      "matched_keyword": "snooker",
+      "description": "Volg de Scottish Open vanuit Venue Cymru van 6 tot 12 december live!",
+      "category": "Snooker",
+      "rediffusion": true
+    },
+    {
+      "start": "2026-12-21T15:15:00+00:00",
+      "stop": "2026-12-21T17:30:00+00:00",
+      "channel": "Eurosport 2",
+      "title": "Snooker: Scottish Open",
+      "subtitle": "Finale",
+      "competition": "Scottish Open",
+      "matched_keyword": "snooker",
+      "description": "Volg de Scottish Open vanuit Venue Cymru van 6 tot 12 december live!",
+      "category": "Snooker",
+      "rediffusion": true
+    },
+    {
+      "start": "2026-12-21T20:00:00+00:00",
+      "stop": "2026-12-21T22:00:00+00:00",
+      "channel": "Eurosport 2",
+      "title": "Snooker: Scottish Open",
+      "subtitle": "Finale",
+      "competition": "Scottish Open",
+      "matched_keyword": "snooker",
+      "description": "Volg de Scottish Open vanuit Venue Cymru van 6 tot 12 december live!",
+      "category": "Snooker",
+      "rediffusion": true
+    },
+    {
+      "start": "2026-12-21T23:00:00+00:00",
+      "stop": "2026-12-22T01:00:00+00:00",
+      "channel": "Eurosport 2",
+      "title": "Snooker: WK in Sheffield",
+      "subtitle": "Shaun Murphy - Wu Yize Finale",
+      "competition": "Championnat du monde",
+      "matched_keyword": "snooker",
+      "description": "Liveverslag van de finale van het WK snooker in Sheffield.",
       "category": "Snooker",
       "rediffusion": true
     }

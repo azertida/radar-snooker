@@ -1,74 +1,14 @@
 {
-  "generated_at": "2026-12-13T20:19:03.916388+00:00",
-  "window_start": "2026-12-13",
+  "generated_at": "2026-12-14T00:46:14.583536+00:00",
+  "window_start": "2026-12-14",
   "window_end": "2026-12-20",
   "source": "Pickx via iptv-org/epg",
   "keywords_size": 1,
   "keywords": [
     "snooker"
   ],
-  "count": 56,
+  "count": 51,
   "programmes": [
-    {
-      "start": "2026-12-13T00:30:00+00:00",
-      "stop": "2026-12-13T02:30:00+00:00",
-      "channel": "Eurosport 1",
-      "title": "Snooker: Shoot Out",
-      "subtitle": "Finale",
-      "competition": "Shoot Out",
-      "matched_keyword": "snooker",
-      "description": "Verslag van het Shoot Out toernooi vanuit de Morningside Arena in Leicester.",
-      "category": "Snooker",
-      "rediffusion": true
-    },
-    {
-      "start": "2026-12-13T04:30:00+00:00",
-      "stop": "2026-12-13T06:00:00+00:00",
-      "channel": "Eurosport 1",
-      "title": "Snooker: Shoot Out",
-      "subtitle": "Finale",
-      "competition": "Shoot Out",
-      "matched_keyword": "snooker",
-      "description": "Verslag van het Shoot Out toernooi vanuit de Morningside Arena in Leicester.",
-      "category": "Snooker",
-      "rediffusion": true
-    },
-    {
-      "start": "2026-12-13T06:00:00+00:00",
-      "stop": "2026-12-13T06:45:00+00:00",
-      "channel": "Eurosport 2",
-      "title": "Snooker: Shoot Out",
-      "subtitle": "Finale",
-      "competition": "Shoot Out",
-      "matched_keyword": "snooker",
-      "description": "Verslag van het Shoot Out toernooi vanuit de Morningside Arena in Leicester.",
-      "category": "Snooker",
-      "rediffusion": true
-    },
-    {
-      "start": "2026-12-13T11:10:00+00:00",
-      "stop": "2026-12-13T12:00:00+00:00",
-      "channel": "Eurosport 2",
-      "title": "Snooker: Shoot Out",
-      "subtitle": "Finale",
-      "competition": "Shoot Out",
-      "matched_keyword": "snooker",
-      "description": "Verslag van het Shoot Out toernooi vanuit de Morningside Arena in Leicester.",
-      "category": "Snooker",
-      "rediffusion": true
-    },
-    {
-      "start": "2026-12-13T14:20:00+00:00",
-      "stop": "2026-12-13T15:30:00+00:00",
-      "channel": "Eurosport 2",
-      "title": "Snooker: Shoot Out",
-      "subtitle": "Finale",
-      "competition": "Shoot Out",
-      "matched_keyword": "snooker",
-      "description": "Verslag van het Shoot Out toernooi vanuit de Morningside Arena in Leicester.",
-      "category": "Snooker",
-      "rediffusion": true
-    },
     {
       "start": "2026-12-14T07:30:00+00:00",
       "stop": "2026-12-14T09:00:00+00:00",

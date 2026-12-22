@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T12:56:44.135270+00:00",
+  "generated_at": "2026-12-22T16:39:46.211983+00:00",
   "window_start": "2026-12-21",
   "window_end": "2026-12-29",
   "source": "Pickx via iptv-org/epg",
@@ -10,8 +10,8 @@
   "count": 60,
   "programmes": [
     {
-      "start": "2026-12-21T23:00:00+00:00",
-      "stop": "2026-12-22T01:00:00+00:00",
+      "start": "2026-12-21T22:58:00+00:00",
+      "stop": "2026-12-22T01:03:00+00:00",
       "channel": "Eurosport 2",
       "title": "Snooker: WK in Sheffield",
       "subtitle": "Shaun Murphy - Wu Yize Finale",
@@ -19,11 +19,11 @@
       "matched_keyword": "snooker",
       "description": "Liveverslag van de finale van het WK snooker in Sheffield.",
       "category": "Snooker",
-      "rediffusion": true
+      "rediffusion": false
     },
     {
-      "start": "2026-12-22T02:00:00+00:00",
-      "stop": "2026-12-22T04:00:00+00:00",
+      "start": "2026-12-22T02:03:00+00:00",
+      "stop": "2026-12-22T04:02:00+00:00",
       "channel": "Eurosport 1",
       "title": "Snooker: WK in Sheffield",
       "subtitle": "Shaun Murphy - Wu Yize Finale",
@@ -34,8 +34,8 @@
       "rediffusion": true
     },
     {
-      "start": "2026-12-22T04:00:00+00:00",
-      "stop": "2026-12-22T06:00:00+00:00",
+      "start": "2026-12-22T03:59:00+00:00",
+      "stop": "2026-12-22T05:58:00+00:00",
       "channel": "Eurosport 2",
       "title": "Snooker: WK in Sheffield",
       "subtitle": "Shaun Murphy - Wu Yize Finale",
@@ -47,7 +47,7 @@
     },
     {
       "start": "2026-12-22T07:30:00+00:00",
-      "stop": "2026-12-22T09:00:00+00:00",
+      "stop": "2026-12-22T08:59:00+00:00",
       "channel": "Eurosport 1",
       "title": "Snooker: WK in Sheffield",
       "subtitle": "Shaun Murphy - Wu Yize Finale",
@@ -58,7 +58,7 @@
       "rediffusion": true
     },
     {
-      "start": "2026-12-22T09:00:00+00:00",
+      "start": "2026-12-22T08:59:00+00:00",
       "stop": "2026-12-22T11:00:00+00:00",
       "channel": "Eurosport 2",
       "title": "Snooker: WK in Sheffield",
@@ -119,7 +119,7 @@
     },
     {
       "start": "2026-12-23T02:00:00+00:00",
-      "stop": "2026-12-23T04:45:00+00:00",
+      "stop": "2026-12-23T04:00:00+00:00",
       "channel": "Eurosport 1",
       "title": "Snooker : British Open",
       "subtitle": "Finale",

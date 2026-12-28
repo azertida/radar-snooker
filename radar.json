@@ -1,122 +1,14 @@
 {
-  "generated_at": "2026-12-27T16:01:43.306758+00:00",
-  "window_start": "2026-12-27",
-  "window_end": "2027-01-03",
+  "generated_at": "2026-12-28T14:48:13.920203+00:00",
+  "window_start": "2026-12-28",
+  "window_end": "2027-01-04",
   "source": "Pickx via iptv-org/epg",
   "keywords_size": 1,
   "keywords": [
     "snooker"
   ],
-  "count": 34,
+  "count": 35,
   "programmes": [
-    {
-      "start": "2026-12-27T00:00:00+00:00",
-      "stop": "2026-12-27T02:00:00+00:00",
-      "channel": "Eurosport 2",
-      "title": "Snooker: Scottish Open",
-      "subtitle": "Zhou Yuelong - Wu Yize - Finale",
-      "competition": "Scottish Open",
-      "matched_keyword": "snooker",
-      "description": "Volg de Scottish Open vanuit Venue Cymru van 6 tot 12 december live!",
-      "category": "Snooker",
-      "rediffusion": true
-    },
-    {
-      "start": "2026-12-27T02:00:00+00:00",
-      "stop": "2026-12-27T04:00:00+00:00",
-      "channel": "Eurosport 1",
-      "title": "Snooker: Scottish Open",
-      "subtitle": "Zhou Yuelong - Wu Yize - Finale",
-      "competition": "Scottish Open",
-      "matched_keyword": "snooker",
-      "description": "Volg de Scottish Open vanuit Venue Cymru van 6 tot 12 december live!",
-      "category": "Snooker",
-      "rediffusion": true
-    },
-    {
-      "start": "2026-12-27T04:00:00+00:00",
-      "stop": "2026-12-27T06:00:00+00:00",
-      "channel": "Eurosport 2",
-      "title": "Snooker: Scottish Open",
-      "subtitle": "Zhou Yuelong - Wu Yize - Finale",
-      "competition": "Scottish Open",
-      "matched_keyword": "snooker",
-      "description": "Volg de Scottish Open vanuit Venue Cymru van 6 tot 12 december live!",
-      "category": "Snooker",
-      "rediffusion": true
-    },
-    {
-      "start": "2026-12-27T07:30:00+00:00",
-      "stop": "2026-12-27T09:00:00+00:00",
-      "channel": "Eurosport 1",
-      "title": "Snooker: Scottish Open",
-      "subtitle": "Zhou Yuelong - Wu Yize - Finale",
-      "competition": "Scottish Open",
-      "matched_keyword": "snooker",
-      "description": "Volg de Scottish Open vanuit Venue Cymru van 6 tot 12 december live!",
-      "category": "Snooker",
-      "rediffusion": true
-    },
-    {
-      "start": "2026-12-27T09:00:00+00:00",
-      "stop": "2026-12-27T11:00:00+00:00",
-      "channel": "Eurosport 2",
-      "title": "Snooker: Scottish Open",
-      "subtitle": "Zhou Yuelong - Wu Yize - Finale",
-      "competition": "Scottish Open",
-      "matched_keyword": "snooker",
-      "description": "Volg de Scottish Open vanuit Venue Cymru van 6 tot 12 december live!",
-      "category": "Snooker",
-      "rediffusion": true
-    },
-    {
-      "start": "2026-12-27T11:00:00+00:00",
-      "stop": "2026-12-27T12:00:00+00:00",
-      "channel": "Eurosport 1",
-      "title": "Snooker: Scottish Open",
-      "subtitle": "Zhou Yuelong - Wu Yize - Finale",
-      "competition": "Scottish Open",
-      "matched_keyword": "snooker",
-      "description": "Volg de Scottish Open vanuit Venue Cymru van 6 tot 12 december live!",
-      "category": "Snooker",
-      "rediffusion": true
-    },
-    {
-      "start": "2026-12-27T16:00:00+00:00",
-      "stop": "2026-12-27T17:00:00+00:00",
-      "channel": "Eurosport 2",
-      "title": "Snooker: Scottish Open",
-      "subtitle": "Zhou Yuelong - Wu Yize - Finale",
-      "competition": "Scottish Open",
-      "matched_keyword": "snooker",
-      "description": "Volg de Scottish Open vanuit Venue Cymru van 6 tot 12 december live!",
-      "category": "Snooker",
-      "rediffusion": true
-    },
-    {
-      "start": "2026-12-27T19:00:00+00:00",
-      "stop": "2026-12-27T21:00:00+00:00",
-      "channel": "Eurosport 1",
-      "title": "Snooker: Scottish Open",
-      "subtitle": "Zhou Yuelong - Wu Yize - Finale",
-      "competition": "Scottish Open",
-      "matched_keyword": "snooker",
-      "description": "Volg de Scottish Open vanuit Venue Cymru van 6 tot 12 december live!",
-      "category": "Snooker",
-      "rediffusion": true
-    },
-    {
-      "start": "2026-12-27T21:00:00+00:00",
-      "stop": "2026-12-27T23:00:00+00:00",
-      "channel": "Eurosport 2",
-      "title": "Snooker: Scottish Open",
-      "subtitle": "Zhou Yuelong - Wu Yize - Finale",
-      "competition": "Scottish Open",
-      "matched_keyword": "snooker",
-      "description": "Volg de Scottish Open vanuit Venue Cymru van 6 tot 12 december live!",
-      "category": "Snooker",
-      "rediffusion": true
-    },
     {
       "start": "2026-12-28T00:00:00+00:00",
       "stop": "2026-12-28T02:00:00+00:00",
@@ -131,7 +23,7 @@
     },
     {
       "start": "2026-12-28T02:00:00+00:00",
-      "stop": "2026-12-28T03:30:00+00:00",
+      "stop": "2026-12-28T03:32:00+00:00",
       "channel": "Eurosport 1",
       "title": "Snooker: English Open",
       "subtitle": "Finale: Ali Carter - Mark Williams (Sessie 2)",
@@ -142,7 +34,7 @@
       "rediffusion": true
     },
     {
-      "start": "2026-12-28T07:30:00+00:00",
+      "start": "2026-12-28T07:34:00+00:00",
       "stop": "2026-12-28T08:45:00+00:00",
       "channel": "Eurosport 1",
       "title": "Snooker: UK Championships",
@@ -211,7 +103,7 @@
       "matched_keyword": "snooker",
       "description": "Volg de Scottish Open vanuit Venue Cymru van 6 tot 12 december live!",
       "category": "Snooker",
-      "rediffusion": true
+      "rediffusion": false
     },
     {
       "start": "2026-12-30T00:00:00+00:00",
@@ -414,6 +306,126 @@
       "competition": "English Open",
       "matched_keyword": "snooker",
       "description": "Liveverslag van de finale van de English Open.",
+      "category": "Snooker",
+      "rediffusion": true
+    },
+    {
+      "start": "2027-01-04T00:30:00+00:00",
+      "stop": "2027-01-04T02:00:00+00:00",
+      "channel": "Eurosport 1",
+      "title": "Snooker: English Open",
+      "subtitle": "Finale: Ali Carter - Mark Williams (Sessie 2)",
+      "competition": "English Open",
+      "matched_keyword": "snooker",
+      "description": "Liveverslag van de finale van de English Open.",
+      "category": "Snooker",
+      "rediffusion": true
+    },
+    {
+      "start": "2027-01-04T02:00:00+00:00",
+      "stop": "2027-01-04T04:00:00+00:00",
+      "channel": "Eurosport 2",
+      "title": "Snooker: English Open",
+      "subtitle": "Finale: Ali Carter - Mark Williams (Sessie 2)",
+      "competition": "English Open",
+      "matched_keyword": "snooker",
+      "description": "Liveverslag van de finale van de English Open.",
+      "category": "Snooker",
+      "rediffusion": true
+    },
+    {
+      "start": "2027-01-04T04:00:00+00:00",
+      "stop": "2027-01-04T06:00:00+00:00",
+      "channel": "Eurosport 1",
+      "title": "Snooker: English Open",
+      "subtitle": "Finale: Ali Carter - Mark Williams (Sessie 2)",
+      "competition": "English Open",
+      "matched_keyword": "snooker",
+      "description": "Liveverslag van de finale van de English Open.",
+      "category": "Snooker",
+      "rediffusion": true
+    },
+    {
+      "start": "2027-01-04T06:00:00+00:00",
+      "stop": "2027-01-04T07:30:00+00:00",
+      "channel": "Eurosport 2",
+      "title": "Snooker: English Open",
+      "subtitle": "Finale: Ali Carter - Mark Williams (Sessie 2)",
+      "competition": "English Open",
+      "matched_keyword": "snooker",
+      "description": "Liveverslag van de finale van de English Open.",
+      "category": "Snooker",
+      "rediffusion": true
+    },
+    {
+      "start": "2027-01-04T07:30:00+00:00",
+      "stop": "2027-01-04T09:30:00+00:00",
+      "channel": "Eurosport 1",
+      "title": "Snooker: Northern Ireland Open",
+      "subtitle": "Northern Ireland Open Finale",
+      "competition": "Northern Ireland Open",
+      "matched_keyword": "snooker",
+      "description": "Mis niks van de Northern Ireland Open in de Waterfront Hall in Belfast, het tweede toernooi in de Home Nations Series.",
+      "category": "Snooker",
+      "rediffusion": true
+    },
+    {
+      "start": "2027-01-04T09:30:00+00:00",
+      "stop": "2027-01-04T12:00:00+00:00",
+      "channel": "Eurosport 2",
+      "title": "Snooker: Northern Ireland Open",
+      "subtitle": "Northern Ireland Open Finale",
+      "competition": "Northern Ireland Open",
+      "matched_keyword": "snooker",
+      "description": "Mis niks van de Northern Ireland Open in de Waterfront Hall in Belfast, het tweede toernooi in de Home Nations Series.",
+      "category": "Snooker",
+      "rediffusion": true
+    },
+    {
+      "start": "2027-01-04T14:30:00+00:00",
+      "stop": "2027-01-04T17:00:00+00:00",
+      "channel": "Eurosport 2",
+      "title": "Snooker: Northern Ireland Open",
+      "subtitle": "Northern Ireland Open Finale",
+      "competition": "Northern Ireland Open",
+      "matched_keyword": "snooker",
+      "description": "Mis niks van de Northern Ireland Open in de Waterfront Hall in Belfast, het tweede toernooi in de Home Nations Series.",
+      "category": "Snooker",
+      "rediffusion": true
+    },
+    {
+      "start": "2027-01-04T19:00:00+00:00",
+      "stop": "2027-01-04T20:45:00+00:00",
+      "channel": "Eurosport 2",
+      "title": "Snooker: Shenzhen Open",
+      "subtitle": "Yuan Sijun - Wu Yize Shenzhen Open Finale Sessie 2",
+      "competition": "Snooker",
+      "matched_keyword": "snooker",
+      "description": "Liveverslag van de Shenzhen Open.",
+      "category": "Snooker",
+      "rediffusion": false
+    },
+    {
+      "start": "2027-01-04T20:45:00+00:00",
+      "stop": "2027-01-04T23:00:00+00:00",
+      "channel": "Eurosport 1",
+      "title": "Snooker: Shenzhen Open",
+      "subtitle": "Yuan Sijun - Wu Yize Shenzhen Open Finale Sessie 2",
+      "competition": "Snooker",
+      "matched_keyword": "snooker",
+      "description": "Liveverslag van de Shenzhen Open.",
+      "category": "Snooker",
+      "rediffusion": false
+    },
+    {
+      "start": "2027-01-04T23:00:00+00:00",
+      "stop": "2027-01-05T00:30:00+00:00",
+      "channel": "Eurosport 2",
+      "title": "Snooker: Shenzhen Open",
+      "subtitle": "Yuan Sijun - Wu Yize Shenzhen Open Finale Sessie 2",
+      "competition": "Snooker",
+      "matched_keyword": "snooker",
+      "description": "Liveverslag van de Shenzhen Open.",
       "category": "Snooker",
       "rediffusion": true
     }

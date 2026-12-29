@@ -1,74 +1,14 @@
 {
-  "generated_at": "2026-12-28T19:58:15.313220+00:00",
-  "window_start": "2026-12-28",
-  "window_end": "2027-01-04",
+  "generated_at": "2026-12-29T13:55:33.040855+00:00",
+  "window_start": "2026-12-29",
+  "window_end": "2027-01-05",
   "source": "Pickx via iptv-org/epg",
   "keywords_size": 1,
   "keywords": [
     "snooker"
   ],
-  "count": 35,
+  "count": 40,
   "programmes": [
-    {
-      "start": "2026-12-28T00:00:00+00:00",
-      "stop": "2026-12-28T02:00:00+00:00",
-      "channel": "Eurosport 2",
-      "title": "Snooker: UK Championships",
-      "subtitle": "Judd Trump - Wu Yize - UK Championship Finale",
-      "competition": "UK Championship",
-      "matched_keyword": "snooker",
-      "description": "Verslag van de finale van het UK Championship.",
-      "category": "Snooker",
-      "rediffusion": true
-    },
-    {
-      "start": "2026-12-28T02:00:00+00:00",
-      "stop": "2026-12-28T03:32:00+00:00",
-      "channel": "Eurosport 1",
-      "title": "Snooker: English Open",
-      "subtitle": "Finale: Ali Carter - Mark Williams (Sessie 2)",
-      "competition": "English Open",
-      "matched_keyword": "snooker",
-      "description": "Liveverslag van de finale van de English Open.",
-      "category": "Snooker",
-      "rediffusion": true
-    },
-    {
-      "start": "2026-12-28T07:34:00+00:00",
-      "stop": "2026-12-28T08:45:00+00:00",
-      "channel": "Eurosport 1",
-      "title": "Snooker: UK Championships",
-      "subtitle": "Judd Trump - Wu Yize - UK Championship Finale",
-      "competition": "UK Championship",
-      "matched_keyword": "snooker",
-      "description": "Verslag van de finale van het UK Championship.",
-      "category": "Snooker",
-      "rediffusion": true
-    },
-    {
-      "start": "2026-12-28T13:30:00+00:00",
-      "stop": "2026-12-28T15:30:00+00:00",
-      "channel": "Eurosport 2",
-      "title": "Snooker: UK Championships",
-      "subtitle": "Judd Trump - Wu Yize - UK Championship Finale",
-      "competition": "UK Championship",
-      "matched_keyword": "snooker",
-      "description": "Verslag van de finale van het UK Championship.",
-      "category": "Snooker",
-      "rediffusion": true
-    },
-    {
-      "start": "2026-12-28T19:00:00+00:00",
-      "stop": "2026-12-28T21:00:00+00:00",
-      "channel": "Eurosport 1",
-      "title": "Snooker: English Open",
-      "subtitle": "Finale: Ali Carter - Mark Williams (Sessie 2)",
-      "competition": "English Open",
-      "matched_keyword": "snooker",
-      "description": "Liveverslag van de finale van de English Open.",
-      "category": "Snooker",
-      "rediffusion": true
-    },
     {
       "start": "2026-12-29T00:00:00+00:00",
       "stop": "2026-12-29T02:00:00+00:00",
@@ -151,7 +91,7 @@
       "matched_keyword": "snooker",
       "description": "Verslag van de finale van het UK Championship.",
       "category": "Snooker",
-      "rediffusion": true
+      "rediffusion": false
     },
     {
       "start": "2026-12-31T00:00:00+00:00",
@@ -426,6 +366,126 @@
       "competition": "Snooker",
       "matched_keyword": "snooker",
       "description": "Liveverslag van de Shenzhen Open.",
+      "category": "Snooker",
+      "rediffusion": true
+    },
+    {
+      "start": "2027-01-05T00:30:00+00:00",
+      "stop": "2027-01-05T02:00:00+00:00",
+      "channel": "Eurosport 1",
+      "title": "Snooker: Shenzhen Open",
+      "subtitle": "Yuan Sijun - Wu Yize Shenzhen Open Finale Sessie 2",
+      "competition": "Snooker",
+      "matched_keyword": "snooker",
+      "description": "Liveverslag van de Shenzhen Open.",
+      "category": "Snooker",
+      "rediffusion": true
+    },
+    {
+      "start": "2027-01-05T02:00:00+00:00",
+      "stop": "2027-01-05T04:00:00+00:00",
+      "channel": "Eurosport 2",
+      "title": "Snooker: Shenzhen Open",
+      "subtitle": "Yuan Sijun - Wu Yize Shenzhen Open Finale Sessie 2",
+      "competition": "Snooker",
+      "matched_keyword": "snooker",
+      "description": "Liveverslag van de Shenzhen Open.",
+      "category": "Snooker",
+      "rediffusion": true
+    },
+    {
+      "start": "2027-01-05T04:00:00+00:00",
+      "stop": "2027-01-05T06:00:00+00:00",
+      "channel": "Eurosport 1",
+      "title": "Snooker: Shenzhen Open",
+      "subtitle": "Yuan Sijun - Wu Yize Shenzhen Open Finale Sessie 2",
+      "competition": "Snooker",
+      "matched_keyword": "snooker",
+      "description": "Liveverslag van de Shenzhen Open.",
+      "category": "Snooker",
+      "rediffusion": true
+    },
+    {
+      "start": "2027-01-05T06:00:00+00:00",
+      "stop": "2027-01-05T07:30:00+00:00",
+      "channel": "Eurosport 2",
+      "title": "Snooker: Shenzhen Open",
+      "subtitle": "Yuan Sijun - Wu Yize Shenzhen Open Finale Sessie 2",
+      "competition": "Snooker",
+      "matched_keyword": "snooker",
+      "description": "Liveverslag van de Shenzhen Open.",
+      "category": "Snooker",
+      "rediffusion": true
+    },
+    {
+      "start": "2027-01-05T07:30:00+00:00",
+      "stop": "2027-01-05T09:30:00+00:00",
+      "channel": "Eurosport 1",
+      "title": "Snooker: International Championship",
+      "subtitle": "Kyren Wilson - John Higgins - International Championship Finale Sessie 2",
+      "competition": "International Championship",
+      "matched_keyword": "snooker",
+      "description": "Liveverslag van het International Championship, een toernooi op de World Snooker Tour in het Chinese Nanjing.",
+      "category": "Snooker",
+      "rediffusion": false
+    },
+    {
+      "start": "2027-01-05T09:30:00+00:00",
+      "stop": "2027-01-05T12:00:00+00:00",
+      "channel": "Eurosport 2",
+      "title": "Snooker: International Championship",
+      "subtitle": "Kyren Wilson - John Higgins - International Championship Finale Sessie 2",
+      "competition": "International Championship",
+      "matched_keyword": "snooker",
+      "description": "Liveverslag van het International Championship, een toernooi op de World Snooker Tour in het Chinese Nanjing.",
+      "category": "Snooker",
+      "rediffusion": false
+    },
+    {
+      "start": "2027-01-05T14:30:00+00:00",
+      "stop": "2027-01-05T17:00:00+00:00",
+      "channel": "Eurosport 2",
+      "title": "Snooker: International Championship",
+      "subtitle": "Kyren Wilson - John Higgins - International Championship Finale Sessie 2",
+      "competition": "International Championship",
+      "matched_keyword": "snooker",
+      "description": "Liveverslag van het International Championship, een toernooi op de World Snooker Tour in het Chinese Nanjing.",
+      "category": "Snooker",
+      "rediffusion": false
+    },
+    {
+      "start": "2027-01-05T19:00:00+00:00",
+      "stop": "2027-01-05T21:00:00+00:00",
+      "channel": "Eurosport 2",
+      "title": "Snooker: Northern Ireland Open",
+      "subtitle": "Northern Ireland Open Finale",
+      "competition": "Northern Ireland Open",
+      "matched_keyword": "snooker",
+      "description": "Mis niks van de Northern Ireland Open in de Waterfront Hall in Belfast, het tweede toernooi in de Home Nations Series.",
+      "category": "Snooker",
+      "rediffusion": true
+    },
+    {
+      "start": "2027-01-05T21:00:00+00:00",
+      "stop": "2027-01-05T23:00:00+00:00",
+      "channel": "Eurosport 1",
+      "title": "Snooker: Northern Ireland Open",
+      "subtitle": "Northern Ireland Open Finale",
+      "competition": "Northern Ireland Open",
+      "matched_keyword": "snooker",
+      "description": "Mis niks van de Northern Ireland Open in de Waterfront Hall in Belfast, het tweede toernooi in de Home Nations Series.",
+      "category": "Snooker",
+      "rediffusion": true
+    },
+    {
+      "start": "2027-01-05T23:00:00+00:00",
+      "stop": "2027-01-06T00:30:00+00:00",
+      "channel": "Eurosport 2",
+      "title": "Snooker: Northern Ireland Open",
+      "subtitle": "Northern Ireland Open Finale",
+      "competition": "Northern Ireland Open",
+      "matched_keyword": "snooker",
+      "description": "Mis niks van de Northern Ireland Open in de Waterfront Hall in Belfast, het tweede toernooi in de Home Nations Series.",
       "category": "Snooker",
       "rediffusion": true
     }

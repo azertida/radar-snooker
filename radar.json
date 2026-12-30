@@ -1,50 +1,14 @@
 {
-  "generated_at": "2026-12-29T17:08:13.445571+00:00",
-  "window_start": "2026-12-29",
-  "window_end": "2027-01-05",
+  "generated_at": "2026-12-30T13:07:40.766972+00:00",
+  "window_start": "2026-12-30",
+  "window_end": "2027-01-06",
   "source": "Pickx via iptv-org/epg",
   "keywords_size": 1,
   "keywords": [
     "snooker"
   ],
-  "count": 40,
+  "count": 47,
   "programmes": [
-    {
-      "start": "2026-12-29T00:00:00+00:00",
-      "stop": "2026-12-29T02:00:00+00:00",
-      "channel": "Eurosport 2",
-      "title": "Snooker: English Open",
-      "subtitle": "Finale: Ali Carter - Mark Williams (Sessie 2)",
-      "competition": "English Open",
-      "matched_keyword": "snooker",
-      "description": "Liveverslag van de finale van de English Open.",
-      "category": "Snooker",
-      "rediffusion": true
-    },
-    {
-      "start": "2026-12-29T02:03:00+00:00",
-      "stop": "2026-12-29T04:01:00+00:00",
-      "channel": "Eurosport 1",
-      "title": "Snooker: Northern Ireland Open",
-      "subtitle": "Kyren Wilson - Jak Jones - Northern Ireland Open Finale Sessie 2",
-      "competition": "Northern Ireland Open",
-      "matched_keyword": "snooker",
-      "description": "Mis niks van de Northern Ireland Open in de Waterfront Hall in Belfast, het tweede toernooi in de Home Nations Series.",
-      "category": "Snooker",
-      "rediffusion": true
-    },
-    {
-      "start": "2026-12-29T18:00:00+00:00",
-      "stop": "2026-12-29T19:30:00+00:00",
-      "channel": "Eurosport 2",
-      "title": "Snooker: Scottish Open",
-      "subtitle": "Zhou Yuelong - Wu Yize - Finale",
-      "competition": "Scottish Open",
-      "matched_keyword": "snooker",
-      "description": "Volg de Scottish Open vanuit Venue Cymru van 6 tot 12 december live!",
-      "category": "Snooker",
-      "rediffusion": false
-    },
     {
       "start": "2026-12-30T00:00:00+00:00",
       "stop": "2026-12-30T02:00:00+00:00",
@@ -79,7 +43,7 @@
       "matched_keyword": "snooker",
       "description": "Volg de Scottish Open vanuit Venue Cymru van 6 tot 12 december live!",
       "category": "Snooker",
-      "rediffusion": true
+      "rediffusion": false
     },
     {
       "start": "2026-12-30T15:15:00+00:00",
@@ -486,6 +450,126 @@
       "competition": "Northern Ireland Open",
       "matched_keyword": "snooker",
       "description": "Mis niks van de Northern Ireland Open in de Waterfront Hall in Belfast, het tweede toernooi in de Home Nations Series.",
+      "category": "Snooker",
+      "rediffusion": true
+    },
+    {
+      "start": "2027-01-06T00:30:00+00:00",
+      "stop": "2027-01-06T02:00:00+00:00",
+      "channel": "Eurosport 1",
+      "title": "Snooker: Northern Ireland Open",
+      "subtitle": "Northern Ireland Open Finale",
+      "competition": "Northern Ireland Open",
+      "matched_keyword": "snooker",
+      "description": "Mis niks van de Northern Ireland Open in de Waterfront Hall in Belfast, het tweede toernooi in de Home Nations Series.",
+      "category": "Snooker",
+      "rediffusion": true
+    },
+    {
+      "start": "2027-01-06T02:00:00+00:00",
+      "stop": "2027-01-06T04:00:00+00:00",
+      "channel": "Eurosport 2",
+      "title": "Snooker: Northern Ireland Open",
+      "subtitle": "Northern Ireland Open Finale",
+      "competition": "Northern Ireland Open",
+      "matched_keyword": "snooker",
+      "description": "Mis niks van de Northern Ireland Open in de Waterfront Hall in Belfast, het tweede toernooi in de Home Nations Series.",
+      "category": "Snooker",
+      "rediffusion": true
+    },
+    {
+      "start": "2027-01-06T04:00:00+00:00",
+      "stop": "2027-01-06T06:00:00+00:00",
+      "channel": "Eurosport 1",
+      "title": "Snooker: Northern Ireland Open",
+      "subtitle": "Northern Ireland Open Finale",
+      "competition": "Northern Ireland Open",
+      "matched_keyword": "snooker",
+      "description": "Mis niks van de Northern Ireland Open in de Waterfront Hall in Belfast, het tweede toernooi in de Home Nations Series.",
+      "category": "Snooker",
+      "rediffusion": true
+    },
+    {
+      "start": "2027-01-06T06:00:00+00:00",
+      "stop": "2027-01-06T07:30:00+00:00",
+      "channel": "Eurosport 2",
+      "title": "Snooker: Northern Ireland Open",
+      "subtitle": "Northern Ireland Open Finale",
+      "competition": "Northern Ireland Open",
+      "matched_keyword": "snooker",
+      "description": "Mis niks van de Northern Ireland Open in de Waterfront Hall in Belfast, het tweede toernooi in de Home Nations Series.",
+      "category": "Snooker",
+      "rediffusion": true
+    },
+    {
+      "start": "2027-01-06T07:30:00+00:00",
+      "stop": "2027-01-06T09:30:00+00:00",
+      "channel": "Eurosport 1",
+      "title": "Snooker: UK Championships",
+      "subtitle": "Judd Trump - Wu Yize - UK Championship Finale",
+      "competition": "UK Championship",
+      "matched_keyword": "snooker",
+      "description": "Verslag van de finale van het UK Championship.",
+      "category": "Snooker",
+      "rediffusion": true
+    },
+    {
+      "start": "2027-01-06T09:30:00+00:00",
+      "stop": "2027-01-06T12:00:00+00:00",
+      "channel": "Eurosport 2",
+      "title": "Snooker: UK Championships",
+      "subtitle": "Judd Trump - Wu Yize - UK Championship Finale",
+      "competition": "UK Championship",
+      "matched_keyword": "snooker",
+      "description": "Verslag van de finale van het UK Championship.",
+      "category": "Snooker",
+      "rediffusion": true
+    },
+    {
+      "start": "2027-01-06T15:35:00+00:00",
+      "stop": "2027-01-06T17:00:00+00:00",
+      "channel": "Eurosport 2",
+      "title": "Snooker: UK Championships",
+      "subtitle": "Judd Trump - Wu Yize - UK Championship Finale",
+      "competition": "UK Championship",
+      "matched_keyword": "snooker",
+      "description": "Verslag van de finale van het UK Championship.",
+      "category": "Snooker",
+      "rediffusion": true
+    },
+    {
+      "start": "2027-01-06T19:00:00+00:00",
+      "stop": "2027-01-06T21:00:00+00:00",
+      "channel": "Eurosport 2",
+      "title": "Snooker: International Championship",
+      "subtitle": "Kyren Wilson - John Higgins - International Championship Finale Sessie 2",
+      "competition": "International Championship",
+      "matched_keyword": "snooker",
+      "description": "Liveverslag van het International Championship, een toernooi op de World Snooker Tour in het Chinese Nanjing.",
+      "category": "Snooker",
+      "rediffusion": true
+    },
+    {
+      "start": "2027-01-06T21:00:00+00:00",
+      "stop": "2027-01-06T23:00:00+00:00",
+      "channel": "Eurosport 1",
+      "title": "Snooker: International Championship",
+      "subtitle": "Kyren Wilson - John Higgins - International Championship Finale Sessie 2",
+      "competition": "International Championship",
+      "matched_keyword": "snooker",
+      "description": "Liveverslag van het International Championship, een toernooi op de World Snooker Tour in het Chinese Nanjing.",
+      "category": "Snooker",
+      "rediffusion": true
+    },
+    {
+      "start": "2027-01-06T23:00:00+00:00",
+      "stop": "2027-01-07T00:30:00+00:00",
+      "channel": "Eurosport 2",
+      "title": "Snooker: International Championship",
+      "subtitle": "Kyren Wilson - John Higgins - International Championship Finale Sessie 2",
+      "competition": "International Championship",
+      "matched_keyword": "snooker",
+      "description": "Liveverslag van het International Championship, een toernooi op de World Snooker Tour in het Chinese Nanjing.",
       "category": "Snooker",
       "rediffusion": true
     }

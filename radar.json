@@ -1,50 +1,14 @@
 {
-  "generated_at": "2027-01-01T17:17:26.824903+00:00",
-  "window_start": "2027-01-01",
-  "window_end": "2027-01-08",
+  "generated_at": "2027-01-02T12:36:17.525245+00:00",
+  "window_start": "2027-01-02",
+  "window_end": "2027-01-09",
   "source": "Pickx via iptv-org/epg",
   "keywords_size": 1,
   "keywords": [
     "snooker"
   ],
-  "count": 58,
+  "count": 62,
   "programmes": [
-    {
-      "start": "2027-01-01T00:00:00+00:00",
-      "stop": "2027-01-01T02:00:00+00:00",
-      "channel": "Eurosport 2",
-      "title": "Snooker: UK Championships",
-      "subtitle": "Judd Trump - Wu Yize - UK Championship Finale",
-      "competition": "UK Championship",
-      "matched_keyword": "snooker",
-      "description": "Verslag van de finale van het UK Championship.",
-      "category": "Snooker",
-      "rediffusion": true
-    },
-    {
-      "start": "2027-01-01T02:00:00+00:00",
-      "stop": "2027-01-01T04:00:00+00:00",
-      "channel": "Eurosport 1",
-      "title": "Snooker: Scottish Open",
-      "subtitle": "Zhou Yuelong - Wu Yize - Finale",
-      "competition": "Scottish Open",
-      "matched_keyword": "snooker",
-      "description": "Volg de Scottish Open vanuit Venue Cymru van 6 tot 12 december live!",
-      "category": "Snooker",
-      "rediffusion": true
-    },
-    {
-      "start": "2027-01-01T19:00:00+00:00",
-      "stop": "2027-01-01T21:00:00+00:00",
-      "channel": "Eurosport 1",
-      "title": "Snooker: Scottish Open",
-      "subtitle": "Zhou Yuelong - Wu Yize - Finale",
-      "competition": "Scottish Open",
-      "matched_keyword": "snooker",
-      "description": "Volg de Scottish Open vanuit Venue Cymru van 6 tot 12 december live!",
-      "category": "Snooker",
-      "rediffusion": true
-    },
     {
       "start": "2027-01-02T00:00:00+00:00",
       "stop": "2027-01-02T02:00:00+00:00",
@@ -702,6 +666,90 @@
       "competition": "Shoot Out",
       "matched_keyword": "snooker",
       "description": "Verslag van het Shoot Out toernooi vanuit de Morningside Arena in Leicester.",
+      "category": "Snooker",
+      "rediffusion": true
+    },
+    {
+      "start": "2027-01-09T00:30:00+00:00",
+      "stop": "2027-01-09T02:00:00+00:00",
+      "channel": "Eurosport 1",
+      "title": "Snooker: Shoot Out",
+      "subtitle": "Finale",
+      "competition": "Shoot Out",
+      "matched_keyword": "snooker",
+      "description": "Verslag van het Shoot Out toernooi vanuit de Morningside Arena in Leicester.",
+      "category": "Snooker",
+      "rediffusion": true
+    },
+    {
+      "start": "2027-01-09T02:00:00+00:00",
+      "stop": "2027-01-09T04:00:00+00:00",
+      "channel": "Eurosport 2",
+      "title": "Snooker: Shoot Out",
+      "subtitle": "Finale",
+      "competition": "Shoot Out",
+      "matched_keyword": "snooker",
+      "description": "Verslag van het Shoot Out toernooi vanuit de Morningside Arena in Leicester.",
+      "category": "Snooker",
+      "rediffusion": true
+    },
+    {
+      "start": "2027-01-09T04:00:00+00:00",
+      "stop": "2027-01-09T06:00:00+00:00",
+      "channel": "Eurosport 1",
+      "title": "Snooker: Shoot Out",
+      "subtitle": "Finale",
+      "competition": "Shoot Out",
+      "matched_keyword": "snooker",
+      "description": "Verslag van het Shoot Out toernooi vanuit de Morningside Arena in Leicester.",
+      "category": "Snooker",
+      "rediffusion": true
+    },
+    {
+      "start": "2027-01-09T06:00:00+00:00",
+      "stop": "2027-01-09T07:30:00+00:00",
+      "channel": "Eurosport 2",
+      "title": "Snooker: Shoot Out",
+      "subtitle": "Finale",
+      "competition": "Shoot Out",
+      "matched_keyword": "snooker",
+      "description": "Verslag van het Shoot Out toernooi vanuit de Morningside Arena in Leicester.",
+      "category": "Snooker",
+      "rediffusion": true
+    },
+    {
+      "start": "2027-01-09T19:00:00+00:00",
+      "stop": "2027-01-09T21:00:00+00:00",
+      "channel": "Eurosport 2",
+      "title": "Snooker: Scottish Open",
+      "subtitle": "Zhou Yuelong - Wu Yize - Finale",
+      "competition": "Scottish Open",
+      "matched_keyword": "snooker",
+      "description": "Volg de Scottish Open vanuit Venue Cymru van 6 tot 12 december live!",
+      "category": "Snooker",
+      "rediffusion": true
+    },
+    {
+      "start": "2027-01-09T21:00:00+00:00",
+      "stop": "2027-01-09T22:30:00+00:00",
+      "channel": "Eurosport 1",
+      "title": "Snooker: Scottish Open",
+      "subtitle": "Zhou Yuelong - Wu Yize - Finale",
+      "competition": "Scottish Open",
+      "matched_keyword": "snooker",
+      "description": "Volg de Scottish Open vanuit Venue Cymru van 6 tot 12 december live!",
+      "category": "Snooker",
+      "rediffusion": true
+    },
+    {
+      "start": "2027-01-09T23:00:00+00:00",
+      "stop": "2027-01-10T00:30:00+00:00",
+      "channel": "Eurosport 2",
+      "title": "Snooker: Scottish Open",
+      "subtitle": "Zhou Yuelong - Wu Yize - Finale",
+      "competition": "Scottish Open",
+      "matched_keyword": "snooker",
+      "description": "Volg de Scottish Open vanuit Venue Cymru van 6 tot 12 december live!",
       "category": "Snooker",
       "rediffusion": true
     }
